@@ -2142,13 +2142,13 @@ function CaseMock({ mock, name }: { mock?: OvsMock; name: string }) {
         {mock === "chat" ? (
           <div className="ovs-mk-main">
             <div className="ovs-bubble">
-              Draft a proposal from the approved project brief.
+              A new proposal is ready for review.
             </div>
             <div className="ovs-bubble ovs-bubble-me">
-              Include the scope and flag anything that needs review.
+              Please confirm the scope and delivery dates.
             </div>
             <div className="ovs-bubble">
-              Draft ready. Your team can review it before sending.
+              Reviewed and approved for handover.
             </div>
             <div className="ovs-mk-wave">
               {Array.from({ length: 28 }, (_, i) => (
@@ -3786,18 +3786,17 @@ export default function OverstoryStudioLanding({
             />
           </div>
           <div className="helion-training-copy">
-            <Kicker n="03" text="AI, for the people doing the work" />
+            <Kicker n="03" text="Training for your team" />
             <h2 className="ovs-h2" id={uid + "training"}>
-              Bring your whole team along.
+              Make your software easier to use.
             </h2>
             <p>
-              From the shop floor to the finance desk, we help teams put AI into
-              practice. Hands-on workshops use the workflows people already
-              know.
+              We train teams on the systems they use. Sessions cover real tasks,
+              with time to practise and ask questions.
             </p>
             <p>
-              Operations. Sales. Marketing. Accounting. Start with one process
-              and build from there.
+              Training can cover operations, sales, marketing, or accounting,
+              with documentation tailored to the agreed workflow.
             </p>
             <a
               href="#contact"
@@ -3853,7 +3852,7 @@ export default function OverstoryStudioLanding({
                       href={c.href || "#contact"}
                       onClick={c.href ? undefined : go("#contact")}
                       className="ovs-card-link"
-                      aria-label={c.client + ": " + c.title}
+                      aria-label={c.client + ": discuss a similar project"}
                     >
                       <div className="ovs-card-art">
                         <span className="ovs-card-sun" />
@@ -4348,9 +4347,9 @@ export default function OverstoryStudioLanding({
             <div className="ovs-foot-top">
               <div className="ovs-news helion-footer-message">
                 <p className="helion-footer-tagline">
-                  Software that hits different.
+                  Software development.
                   <br />
-                  AI that actually ships.
+                  From scope to support.
                 </p>
                 <a className="ovs-btn ovs-btn-dark" href={"mailto:" + email}>
                   Start a conversation <Arrow />

@@ -5,13 +5,14 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://helion.agency"),
-  title: "Helion — Software Studio & AI Consulting",
+  title: "Helion — Software Development Studio",
   description:
-    "Helion builds in-house software, custom enterprise systems, and practical AI workflows for established businesses.",
+    "Helion Studio LLC builds applications, custom business systems, and software integrations.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Helion — Software Studio & AI Consulting",
-    description: "Software that hits different. AI that actually ships.",
+    title: "Helion — Software Development Studio",
+    description:
+      "Software, built well. Applications, business systems, and integrations.",
     url: "/",
     siteName: "Helion",
     type: "website",

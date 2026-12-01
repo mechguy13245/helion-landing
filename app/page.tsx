@@ -13,37 +13,37 @@ export default function Home() {
       links={[
         { label: "Studio", href: "#about" },
         { label: "What we do", href: "#services" },
-        { label: "Products", href: "#work" },
+        { label: "Examples", href: "#work" },
         { label: "Our process", href: "#process" },
         { label: "Questions", href: "#faq" },
       ]}
       hero={{
-        lead: "Products with soul.",
-        words: ["AI", "Apps", "Systems"],
-        tail: "built to work.",
+        lead: "Software, built well.",
+        words: ["For your business."],
+        tail: "",
         trusted:
-          "We build in-house products, engineer custom enterprise software, and help businesses put AI to work.",
+          "We build web applications, custom business software, and integrations that help teams do their work.",
         cue: "Explore the studio",
       }}
       logos={[]}
       manifesto={{
-        kicker: "Software studio & AI agency",
-        text: "We build apps people love—and AI that runs your business. [leaf] From our roots in Web3 tooling to consumer products and enterprise platforms, we bring the same care to the code, the interface, and the people who use it.",
+        kicker: "Software development studio",
+        text: "We build our own products and custom software for other businesses. [leaf] Our work spans applications, enterprise systems, and the integrations between them. We stay involved from the first requirements through development and handover.",
       }}
       stats={null}
       services={{
         kicker: "What we do",
-        title: "One studio. Products, platforms, and practical AI.",
-        text: "We build our own products and bring that same engineering craft to your business.",
+        title: "Software for the way you work.",
+        text: "From a new application to an internal system, we help you define, build, and maintain the software you need.",
         items: [
           {
             title: "In-house products",
             art: "product",
             time: "Build & run",
-            text: "Consumer applications and AI tools we design, ship, and run ourselves. Our advice starts with the work of building real software.",
+            text: "Applications we design, build, and maintain ourselves. We bring that experience to product development for our clients.",
             tags: [
               "Consumer apps",
-              "AI tools",
+              "Web applications",
               "Product engineering",
               "Iteration",
             ],
@@ -52,7 +52,7 @@ export default function Home() {
             title: "Enterprise software",
             art: "system",
             time: "Built around you",
-            text: "Your business has its own logic. We engineer custom ERPs and internal platforms around your teams, data, and day-to-day operations.",
+            text: "Custom ERPs and internal tools that bring orders, inventory, reporting, and approvals into one place.",
             tags: [
               "Custom ERPs",
               "Internal platforms",
@@ -61,34 +61,34 @@ export default function Home() {
             ],
           },
           {
-            title: "AI consulting",
+            title: "Integrations & automation",
             art: "code",
-            time: "Practical adoption",
-            text: "Find where AI can make a difference, connect it to the tools you already use, and keep people in control of the decisions that matter.",
+            time: "Connected systems",
+            text: "Connect existing software and automate repeatable tasks, from moving data between systems to generating reports.",
             tags: [
-              "Workflow audits",
+              "Process review",
               "Automation",
               "Tool integration",
-              "Human review",
+              "Approvals",
             ],
           },
           {
             title: "Team training",
             art: "brand",
             time: "Hands-on workshops",
-            text: "Help leaders and teams use AI in work they already understand. We train across operations, sales, marketing, and accounting.",
+            text: "Practical training on the software and processes your team uses, with documentation they can refer to after the session.",
             tags: [
               "Executive workshops",
-              "Team enablement",
+              "Team workshops",
               "Real workflows",
-              "AI adoption",
+              "Documentation",
             ],
           },
           {
-            title: "Core engineering",
+            title: "Systems engineering",
             art: "site",
             time: "Web3 roots",
-            text: "We started in Web3 tooling, where permissions, precision, and reliability matter from day one. That discipline still shapes everything we ship.",
+            text: "Helion began in Web3 tooling. We apply that experience in permissions, security, and reliability to the systems we build today.",
             tags: [
               "Security",
               "Permissions",
@@ -99,19 +99,19 @@ export default function Home() {
         ],
       }}
       work={{
-        kicker: "Product directions · illustrative concepts",
-        title: "Useful by design. Made to be used.",
-        next: "Your next idea, built.",
+        kicker: "Interface concepts",
+        title: "Examples of what we build.",
+        next: "Have a project in mind?",
         items: [
           {
-            client: "AI workspace",
+            client: "Team workspace",
             mark: "scribe",
             kind: "Interface concept",
-            title: "Scattered updates. One clear brief.",
-            metric: "AI tools",
-            metricLabel:
-              "A workspace for reviewing summaries against source notes.",
+            title: "Find team updates in one place.",
+            metric: "Web applications",
+            metricLabel: "Updates, notes, and decisions in a shared workspace.",
             year: "Preview",
+            href: "/contact",
             mock: "doc",
             tint: ["#dedfcf", "#a6b5a0"],
           },
@@ -119,11 +119,11 @@ export default function Home() {
             client: "Sales workflows",
             mark: "slash",
             kind: "Interface concept",
-            title: "More conversations. Less admin.",
+            title: "Track proposals from draft to approval.",
             metric: "Sales",
-            metricLabel:
-              "Proposal drafts and CRM workflows, with your team in control.",
+            metricLabel: "Manage proposals, approvals, and customer records.",
             year: "Preview",
+            href: "/contact",
             mock: "chat",
             tint: ["#e9e2cf", "#c9a865"],
           },
@@ -131,11 +131,12 @@ export default function Home() {
             client: "Operations platform",
             mark: "knot",
             kind: "Interface concept",
-            title: "Keep the moving parts moving.",
+            title: "Review orders and inventory.",
             metric: "Enterprise",
             metricLabel:
               "Orders, inventory, and exceptions in one operational view.",
             year: "Preview",
+            href: "/contact",
             mock: "dashboard",
             tint: ["#d4e0ee", "#7d9cc4"],
           },
@@ -143,10 +144,11 @@ export default function Home() {
             client: "Focus app",
             mark: "venn",
             kind: "Interface concept",
-            title: "Make room for your next good idea.",
+            title: "Plan a focused work session.",
             metric: "Consumer",
-            metricLabel: "A simple space to plan, focus, and make progress.",
+            metricLabel: "A timer and task list for planning focused work.",
             year: "Preview",
+            href: "/contact",
             mock: "mobile",
             tint: ["#e6d9e4", "#b48aa8"],
           },
@@ -154,7 +156,7 @@ export default function Home() {
       }}
       process={{
         kicker: "How we work",
-        title: "From a useful idea to everyday impact.",
+        title: "From scope to handover.",
         steps: [
           {
             name: "Discover",
@@ -185,21 +187,21 @@ export default function Home() {
       quotes={null}
       pricing={null}
       faq={{
-        kicker: "Good questions",
-        title: "Let’s make things clear.",
+        kicker: "Questions",
+        title: "Before we start.",
         text: "Have a product in mind or a workflow that needs attention? Tell us about it.",
         items: [
           {
             q: "What does Helion do?",
-            a: "We are a software studio and AI consulting agency. We build in-house consumer and AI products, custom enterprise software, and practical AI workflows for established businesses.",
+            a: "We build applications, custom enterprise systems, and integrations. We also develop our own products and train teams on the software they use.",
           },
           {
             q: "Can you work with our existing software?",
             a: "Yes. We start by understanding the tools, data, and permissions you already use, then identify the integrations or custom software your workflow needs.",
           },
           {
-            q: "Where can AI help our business?",
-            a: "Operations reporting, sales proposals, marketing content pipelines, and invoice reconciliation are common starting points. We assess a specific workflow and decide how AI should fit into it.",
+            q: "What can you automate?",
+            a: "Reporting, data entry between systems, approvals, and invoice reconciliation are common starting points. We review the process and available data before recommending an approach.",
           },
           {
             q: "Do you train our team?",
@@ -207,7 +209,7 @@ export default function Home() {
           },
           {
             q: "What is your engineering background?",
-            a: "Helion began in Web3 tooling. The attention to permissions, reliability, and precise systems design from that work carries into our enterprise platforms and AI products.",
+            a: "Helion began in Web3 tooling. That work informs how we approach permissions, security, and reliability in business software.",
           },
           {
             q: "How do we start?",
@@ -216,8 +218,8 @@ export default function Home() {
         ],
       }}
       cta={{
-        title: "Ready to build something iconic?",
-        text: "A new product. A better system. Your first step with AI. Tell us what’s on your mind.",
+        title: "Let’s discuss your project.",
+        text: "Tell us what you need to build or improve. We’ll discuss the scope, priorities, and next steps.",
         button: "Start a conversation",
       }}
       footer={{
@@ -237,9 +239,9 @@ export default function Home() {
           {
             title: "Capabilities",
             links: [
-              { label: "Products & AI tools", href: "#work" },
+              { label: "Application examples", href: "#work" },
               { label: "Enterprise software", href: "#services" },
-              { label: "AI consulting & training", href: "#training" },
+              { label: "Team training", href: "#training" },
             ],
           },
         ],

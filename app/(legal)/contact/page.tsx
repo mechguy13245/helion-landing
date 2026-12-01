@@ -67,9 +67,8 @@ export default function ContactPage() {
       <section>
         <h2>What we provide</h2>
         <p>
-          We build in-house consumer and AI applications, engineer custom
-          enterprise software and ERPs, and deliver AI consulting, workflow
-          integration, and team training.
+          We develop applications, custom enterprise software and ERPs, and
+          integrations. We also provide software consulting and team training.
         </p>
         <p>
           Project scope, fees, delivery arrangements, and support terms are
