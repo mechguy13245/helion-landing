@@ -1,329 +1,245 @@
-import Image from "next/image";
-import {
-  Boxes,
-  Check,
-  Code2,
-  Layers3,
-  ShieldCheck,
-  Sparkles,
-  Workflow,
-  Zap,
-} from "lucide-react";
-import { Header, Wordmark } from "./header";
-import { Inquiry } from "./inquiry";
-import { EnterprisePreview, ProductPreviews } from "./product-previews";
-import { contactEmail, contactLink, navigation } from "./site";
-import { Workflows } from "./workflows";
+import HelionTemplate from "../components/helion-template";
+import { contactEmail } from "./site";
 
 export default function Home() {
   return (
-    <>
-      <a href="#main" className="skip-link">
-        Skip to content
-      </a>
-      <Header />
-      <main id="main">
-        <section className="hero container" aria-labelledby="hero-title">
-          <div className="hero-ambient" aria-hidden="true" />
-          <div className="hero-copy">
-            <p className="hero-badge mono">
-              <Sparkles size={13} /> SOFTWARE STUDIO &amp; AI AGENCY
-            </p>
-            <h1 id="hero-title">
-              Products with
-              <br />
-              <span className="gradient-text">soul.</span> Systems
-              <br />
-              with scale.
-            </h1>
-            <p className="hero-description">
-              We build apps people love—and AI that runs your business. In-house
-              products, custom ERPs, and hands-on AI consulting. All under one
-              roof.
-            </p>
-            <div className="hero-actions">
-              <a href="#contact" className="button gradient-button">
-                Let’s build something
-              </a>
-              <a href="#products" className="button glass-button">
-                Explore products
-              </a>
-            </div>
-            <div className="hero-note">
-              <span className="mini-orbit" aria-hidden="true" />
-              <span>From first idea to shipped product.</span>
-            </div>
-          </div>
-          <div className="hero-art">
-            <Image
-              src="/solar-glass.jpg"
-              alt="A sculptural glass solar ring refracting orange, violet, and mint light"
-              fill
-              priority
-              sizes="(max-width: 760px) 100vw, 65vw"
-            />
-            <div className="floating-widget widget-ai glass">
-              <span className="widget-icon">
-                <Sparkles size={18} />
-              </span>
-              <div>
-                <span>AI WORKFLOW</span>
-                <strong>Ideas into action.</strong>
-              </div>
-              <span className="widget-check">
-                <Check size={13} />
-              </span>
-            </div>
-            <div className="floating-widget widget-build glass">
-              <span className="widget-icon cyan">
-                <Code2 size={18} />
-              </span>
-              <div>
-                <span>THE HELION WAY</span>
-                <strong>Built. Tested. Shipped.</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section
-          className="capabilities container"
-          aria-labelledby="capabilities-title"
-        >
-          <div className="section-kicker">
-            <span className="eyebrow">ONE STUDIO. MANY POSSIBILITIES.</span>
-            <h2 id="capabilities-title" className="sr-only">
-              What we do
-            </h2>
-            <span className="mono muted">IDEA → ENGINEERING → IMPACT</span>
-          </div>
-          <div className="capability-grid">
-            <a className="capability glass orange" href="#products">
-              <span className="icon-squircle">
-                <Layers3 size={23} />
-              </span>
-              <h3>Apps worth opening.</h3>
-              <p>
-                Consumer products and AI tools we dream up, build, and run
-                ourselves.
-              </p>
-              <span className="card-link">
-                In-house products <span>↗</span>
-              </span>
-            </a>
-            <a className="capability glass cyan" href="#enterprise">
-              <span className="icon-squircle">
-                <Boxes size={23} />
-              </span>
-              <h3>Your business. Connected.</h3>
-              <p>
-                Custom ERPs and internal platforms made for the way your teams
-                work.
-              </p>
-              <span className="card-link">
-                Enterprise software <span>↗</span>
-              </span>
-            </a>
-            <a className="capability glass mint" href="#consulting">
-              <span className="icon-squircle">
-                <Workflow size={23} />
-              </span>
-              <h3>AI, put to work.</h3>
-              <p>
-                Practical automations and training that bring your whole team
-                along.
-              </p>
-              <span className="card-link">
-                AI consulting &amp; training <span>↗</span>
-              </span>
-            </a>
-          </div>
-        </section>
-
-        <section
-          className="section container"
-          id="products"
-          aria-labelledby="products-title"
-        >
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow orange">BUILT BY HELION</p>
-              <h2 id="products-title">
-                Small details.
-                <br />
-                <span className="muted-heading">Big product energy.</span>
-              </h2>
-            </div>
-            <p>
-              Useful by design. A joy to use.
-              <br />
-              Explore a few directions from our studio.
-              <br />
-              <span className="concept-note">
-                Illustrative product concepts.
-              </span>
-            </p>
-          </div>
-          <ProductPreviews />
-        </section>
-
-        <section
-          className="enterprise-section section"
-          id="enterprise"
-          aria-labelledby="enterprise-title"
-        >
-          <div className="container enterprise-grid">
-            <div className="enterprise-copy">
-              <p className="eyebrow cyan">ENTERPRISE, REIMAGINED</p>
-              <h2 id="enterprise-title">
-                Serious systems.
-                <br />
-                <span className="muted-heading">Zero friction.</span>
-              </h2>
-              <p>
-                Your business has its own logic. Your software should too. We
-                connect the tools, data, and teams behind your operations.
-              </p>
-              <ul className="feature-list">
-                <li>
-                  <Check size={16} /> Custom ERPs &amp; internal platforms
-                </li>
-                <li>
-                  <Check size={16} /> Integrations that connect your existing
-                  tools
-                </li>
-                <li>
-                  <Check size={16} /> Permissions, reporting &amp; room to grow
-                </li>
-              </ul>
-              <a className="button glass-button" href="#contact">
-                Build your platform
-              </a>
-            </div>
-            <EnterprisePreview />
-          </div>
-        </section>
-
-        <section
-          className="section container consulting-section"
-          id="consulting"
-          aria-labelledby="consulting-title"
-        >
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow mint">REAL BUSINESS. PRACTICAL AI.</p>
-              <h2 id="consulting-title">
-                Less busywork.
-                <br />
-                <span className="mint-text">More possibility.</span>
-              </h2>
-            </div>
-            <p>
-              Bring AI into the work you do every day.
-              <br />
-              Start with one process. Build from there.
-            </p>
-          </div>
-          <Workflows />
-        </section>
-
-        <section
-          className="section container about-section"
-          id="about"
-          aria-labelledby="about-title"
-        >
-          <div className="about-card glass">
-            <div>
-              <p className="eyebrow violet">OUR ROOTS RUN DEEP</p>
-              <h2 id="about-title">
-                Web3 roots.
-                <br />A builder’s mindset.
-              </h2>
-              <p>
-                We started in Web3 tooling, where permissions, precision, and
-                reliability matter from day one. Now that same engineering
-                discipline powers the products and platforms we build.
-              </p>
-              <a href="#contact" className="text-link">
-                Meet your next engineering partner
-              </a>
-            </div>
-            <div className="engineering-principles">
-              <div>
-                <ShieldCheck size={24} />
-                <h3>Careful by default.</h3>
-                <p>Security and clear data boundaries from the start.</p>
-              </div>
-              <div>
-                <Zap size={24} />
-                <h3>Made for real work.</h3>
-                <p>Build, test, and refine around everyday use.</p>
-              </div>
-              <div>
-                <Code2 size={24} />
-                <h3>Craft, all the way down.</h3>
-                <p>Thoughtful interfaces backed by maintainable code.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section
-          className="container contact-section"
-          id="contact"
-          aria-labelledby="contact-title"
-        >
-          <div className="contact-card glass">
-            <span className="contact-orbit" aria-hidden="true" />
-            <p className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
-            <h2 id="contact-title">
-              Let’s build
-              <br />
-              something <span className="gradient-text">iconic.</span>
-            </h2>
-            <p>
-              A new product. A better system. Your first step with AI.
-              <br />
-              Tell us what’s on your mind.
-            </p>
-            <Inquiry />
-          </div>
-        </section>
-      </main>
-      <footer className="container footer">
-        <div className="footer-top">
-          <div>
-            <a href="#top" aria-label="Helion home">
-              <Wordmark />
-            </a>
-            <p>
-              Software that hits different.
-              <br />
-              AI that actually ships.
-            </p>
-          </div>
-          <div>
-            <span className="eyebrow">EXPLORE</span>
-            {navigation.map(({ label, href }) => (
-              <a href={href} key={href}>
-                {label}
-              </a>
-            ))}
-          </div>
-          <div>
-            <span className="eyebrow">START A CONVERSATION</span>
-            <a href={contactLink}>{contactEmail}</a>
-            <span className="footer-note">Good things start with a hello.</span>
-          </div>
-        </div>
-        <div className="footer-watermark" aria-hidden="true">
-          helion<span>✦</span>
-        </div>
-        <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Helion. Built with intent.</span>
-          <a href="#top">Back to top ↑</a>
-        </div>
-      </footer>
-    </>
+    <HelionTemplate
+      brand="Helion"
+      theme="light"
+      themeToggle={false}
+      photo="/studio.jpg"
+      links={[
+        { label: "Studio", href: "#about" },
+        { label: "What we do", href: "#services" },
+        { label: "Products", href: "#work" },
+        { label: "Our process", href: "#process" },
+        { label: "Questions", href: "#faq" },
+      ]}
+      hero={{
+        lead: "Products with soul.",
+        words: ["AI", "Apps", "Systems"],
+        tail: "built to work.",
+        trusted:
+          "We build in-house products, engineer custom enterprise software, and help businesses put AI to work.",
+        cue: "Explore the studio",
+      }}
+      logos={[]}
+      manifesto={{
+        kicker: "Software studio & AI agency",
+        text: "We build apps people love—and AI that runs your business. [leaf] From our roots in Web3 tooling to consumer products and enterprise platforms, we bring the same care to the code, the interface, and the people who use it.",
+      }}
+      stats={null}
+      services={{
+        kicker: "What we do",
+        title: "One studio. Products, platforms, and practical AI.",
+        text: "We build our own products and bring that same engineering craft to your business.",
+        items: [
+          {
+            title: "In-house products",
+            art: "product",
+            time: "Build & run",
+            text: "Consumer applications and AI tools we design, ship, and run ourselves. Our advice starts with the work of building real software.",
+            tags: [
+              "Consumer apps",
+              "AI tools",
+              "Product engineering",
+              "Iteration",
+            ],
+          },
+          {
+            title: "Enterprise software",
+            art: "system",
+            time: "Built around you",
+            text: "Your business has its own logic. We engineer custom ERPs and internal platforms around your teams, data, and day-to-day operations.",
+            tags: [
+              "Custom ERPs",
+              "Internal platforms",
+              "Integrations",
+              "Reporting",
+            ],
+          },
+          {
+            title: "AI consulting",
+            art: "code",
+            time: "Practical adoption",
+            text: "Find where AI can make a difference, connect it to the tools you already use, and keep people in control of the decisions that matter.",
+            tags: [
+              "Workflow audits",
+              "Automation",
+              "Tool integration",
+              "Human review",
+            ],
+          },
+          {
+            title: "Team training",
+            art: "brand",
+            time: "Hands-on workshops",
+            text: "Help leaders and teams use AI in work they already understand. We train across operations, sales, marketing, and accounting.",
+            tags: [
+              "Executive workshops",
+              "Team enablement",
+              "Real workflows",
+              "AI adoption",
+            ],
+          },
+          {
+            title: "Core engineering",
+            art: "site",
+            time: "Web3 roots",
+            text: "We started in Web3 tooling, where permissions, precision, and reliability matter from day one. That discipline still shapes everything we ship.",
+            tags: [
+              "Security",
+              "Permissions",
+              "Reliability",
+              "Maintainable systems",
+            ],
+          },
+        ],
+      }}
+      work={{
+        kicker: "Product directions · illustrative concepts",
+        title: "Useful by design. Made to be used.",
+        next: "Your next idea, built.",
+        items: [
+          {
+            client: "AI workspace",
+            mark: "scribe",
+            kind: "Interface concept",
+            title: "Scattered updates. One clear brief.",
+            metric: "AI tools",
+            metricLabel:
+              "A workspace for reviewing summaries against source notes.",
+            year: "Preview",
+            mock: "doc",
+            tint: ["#dedfcf", "#a6b5a0"],
+          },
+          {
+            client: "Sales workflows",
+            mark: "slash",
+            kind: "Interface concept",
+            title: "More conversations. Less admin.",
+            metric: "Sales",
+            metricLabel:
+              "Proposal drafts and CRM workflows, with your team in control.",
+            year: "Preview",
+            mock: "chat",
+            tint: ["#e9e2cf", "#c9a865"],
+          },
+          {
+            client: "Operations platform",
+            mark: "knot",
+            kind: "Interface concept",
+            title: "Keep the moving parts moving.",
+            metric: "Enterprise",
+            metricLabel:
+              "Orders, inventory, and exceptions in one operational view.",
+            year: "Preview",
+            mock: "dashboard",
+            tint: ["#d4e0ee", "#7d9cc4"],
+          },
+          {
+            client: "Focus app",
+            mark: "venn",
+            kind: "Interface concept",
+            title: "Make room for your next good idea.",
+            metric: "Consumer",
+            metricLabel: "A simple space to plan, focus, and make progress.",
+            year: "Preview",
+            mock: "mobile",
+            tint: ["#e6d9e4", "#b48aa8"],
+          },
+        ],
+      }}
+      process={{
+        kicker: "How we work",
+        title: "From a useful idea to everyday impact.",
+        steps: [
+          {
+            name: "Discover",
+            when: "Start with the work",
+            title: "Find the right problem.",
+            text: "We look at your users, processes, and existing systems. Together, we define what needs to change and what a useful result looks like.",
+          },
+          {
+            name: "Shape",
+            when: "Make it concrete",
+            title: "Design the way forward.",
+            text: "Turn the problem into a clear scope, product flows, and a technical approach your team can review.",
+          },
+          {
+            name: "Build",
+            when: "Bring it to life",
+            title: "Ship, test, refine.",
+            text: "Build the product or workflow, connect the tools, and work through real scenarios with the people who will use it.",
+          },
+          {
+            name: "Adopt",
+            when: "Make it everyday",
+            title: "Launch with your team.",
+            text: "Bring people along with practical training and clear documentation. Keep improving the software as the business grows.",
+          },
+        ],
+      }}
+      quotes={null}
+      pricing={null}
+      faq={{
+        kicker: "Good questions",
+        title: "Let’s make things clear.",
+        text: "Have a product in mind or a workflow that needs attention? Tell us about it.",
+        items: [
+          {
+            q: "What does Helion do?",
+            a: "We are a software studio and AI consulting agency. We build in-house consumer and AI products, custom enterprise software, and practical AI workflows for established businesses.",
+          },
+          {
+            q: "Can you work with our existing software?",
+            a: "Yes. We start by understanding the tools, data, and permissions you already use, then identify the integrations or custom software your workflow needs.",
+          },
+          {
+            q: "Where can AI help our business?",
+            a: "Operations reporting, sales proposals, marketing content pipelines, and invoice reconciliation are common starting points. We assess a specific workflow and decide how AI should fit into it.",
+          },
+          {
+            q: "Do you train our team?",
+            a: "Yes. We run hands-on workshops for leaders and teams, using familiar workflows and practical guidance on tool choice, review, and everyday adoption.",
+          },
+          {
+            q: "What is your engineering background?",
+            a: "Helion began in Web3 tooling. The attention to permissions, reliability, and precise systems design from that work carries into our enterprise platforms and AI products.",
+          },
+          {
+            q: "How do we start?",
+            a: "Email us with what you are building or the process you want to improve. We can use that context to discuss scope, priorities, and an approach.",
+          },
+        ],
+      }}
+      cta={{
+        title: "Ready to build something iconic?",
+        text: "A new product. A better system. Your first step with AI. Tell us what’s on your mind.",
+        button: "Start a conversation",
+      }}
+      footer={{
+        columns: [
+          {
+            title: "Studio",
+            links: [
+              { label: "About Helion", href: "#about" },
+              { label: "Our process", href: "#process" },
+              { label: "Questions", href: "#faq" },
+            ],
+          },
+          {
+            title: "Capabilities",
+            links: [
+              { label: "Products & AI tools", href: "#work" },
+              { label: "Enterprise software", href: "#services" },
+              { label: "AI consulting & training", href: "#training" },
+            ],
+          },
+        ],
+        note: "Clarity engineered.",
+      }}
+      email={contactEmail}
+    />
   );
 }
