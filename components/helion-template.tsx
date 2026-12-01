@@ -4396,7 +4396,7 @@ export default function OverstoryStudioLanding({
           </div>
           <div className="ovs-wrap ovs-foot-bottom">
             <span>
-              © {new Date().getFullYear()} {brand} Studio
+              © {new Date().getFullYear()} {business.name}
             </span>
             <span>{ft.note}</span>
             <button
