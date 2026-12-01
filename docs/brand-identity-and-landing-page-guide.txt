@@ -1,0 +1,361 @@
+Helion — Brand Identity & Landing Page Guide
+Domain: helion.agency
+Reference Aesthetic: Bending Spoons (Minimalist Institutional Tech, Editorial Precision, High-Contrast Restraint)
+Version: 1.0
+1. Brand Strategy & Positioning
+Brand Overview
+Helion is a software development studio and AI consulting agency. Born out of deep technical roots in Web3 tooling, Helion has evolved into a multi-disciplinary engineering powerhouse that operates across three synergistic verticals:
+
+In-House Products & AI Tools: Designing, building, and scaling proprietary software applications and AI-native utilities.
+Custom Enterprise Software: Engineering mission-critical operational systems, including bespoke ERPs and internal platforms built for scale.
+AI Consulting & Workforce Training: Partnering with traditional businesses to audit, integrate, and train teams on AI workflows across operations, sales, marketing, and accounting.
+Brand Essence & Positioning Statement
+Brand Essence: Clarity Engineered.
+Positioning Statement: For ambitious enterprises and traditional businesses navigating the AI shift, Helion is the engineering-first software studio and consulting partner that turns complex technology into reliable, everyday operational leverage—combining the rigor of systems engineering with the pragmatism of real-world business transformation.
+Core Brand Pillars
+Systems-Grade Rigor: Forged in Web3 infrastructure where code cannot fail; we bring deterministic reliability to enterprise software and AI.
+Builders Who Advise: Unlike pure-play consultancies that only deliver slide decks, we build and ship our own products—our advice is grounded in production code.
+Pragmatic Transformation: We demystify AI for traditional industries, focusing on measurable ROI in sales, accounting, marketing, and operations rather than hype.
+Quiet Confidence: Inspired by Bending Spoons, we let craftsmanship, clarity, and outcomes speak louder than flashy marketing gimmicks.
+Voice, Tone & Copywriting Rules
+Tone: Direct, articulate, calm, authoritative, and human.
+Avoid: Buzzword soup ("revolutionary," "disruptive," "synergistic," "next-gen Web3/AI ninja"), exclamation marks, and vague promises.
+Headline Style: Short, declarative, and confident.
+Hero Headline Options:
+"Software built to endure. AI built to work."
+"We engineer products, enterprise systems, and AI-ready businesses."
+"Deep engineering for modern enterprises."
+Sub-headline Example: "Helion is a software studio and consulting agency. We build in-house AI products, custom ERP systems, and practical AI workflows for traditional businesses."
+2. Visual Direction: The Bending Spoons Blueprint
+Bending Spoons stands out in tech because it rejects generic SaaS templates (dark-mode purple gradients, floating 3D blobs, neon glows) in favor of an architectural, editorial, gallery-like aesthetic. Helion adopts this exact discipline:
+
+90% Neutral, 10% Signal: Stark white, warm alabaster, and deep obsidian do the heavy lifting. Color is used surgically to draw attention, never as decoration.
+Typography as Architecture: Oversized, tight-tracked sans-serif headlines anchor each section, paired with generous whitespace (minimum 120px–160px vertical padding between sections).
+Crisp Structural Grids: Clean 12-column layouts separated by razor-thin 1px hairlines (#E6E6E2).
+Real Human & Editorial Photography: Warm, high-contrast photography of real people, architecture, and craft—contrasted against ultra-clean, flat software UI frames.
+Light/Dark Chapter Rhythm: The site opens in crisp, luminous Light Mode (signaling transparency and enterprise trust), transitions into deep Obsidian Dark Mode for product showcases and engineering depth, and returns to Light Mode for consulting and contact.
+3. Complete Color System
+3.1 Brand Core Colors
+The name Helion evokes solar energy, precision, and illumination. Rather than generic "tech blue" or "AI purple," Helion claims a refined Solar Ember accent paired with architectural neutrals.
+
+Role
+Color Name
+HEX
+RGB
+Usage Guidelines
+Primary Brand Dark
+Helion Obsidian
+#0B0C0E
+11, 12, 14
+Primary wordmark on light, primary headlines, dark-section backgrounds, primary CTA buttons.
+Primary Brand Light
+Pure Daylight
+#FFFFFF
+255, 255, 255
+Main website canvas, wordmark on dark backgrounds, high-contrast text on dark.
+Secondary Neutral
+Warm Alabaster
+#F6F6F3
+246, 246, 243
+Alternate section backgrounds, subtle cards, product showcase containers.
+Signature Brand Accent
+Solar Ember
+#E04F16
+224, 79, 22
+Sparingly used (max 5–10% of screen): active states, key eyebrow dots, primary highlight links, hover accents, brand mark spark.
+Accent Hover / Deep
+Burnt Sienna
+#B83D0D
+184, 61, 13
+Hover/pressed state for Solar Ember interactive elements.
+
+3.2 Website UI & Surface Palette
+A complete token set for designing and coding helion.agency across both Light and Dark chapters.
+
+Token Category
+Token Name
+HEX
+Usage
+Light Surfaces
+--bg-canvas
+#FFFFFF
+Default page background.
+
+
+--bg-subtle
+#F6F6F3
+Secondary section backgrounds, bento cards, testimonials.
+
+
+--bg-elevated
+#EFEFEA
+Hover states on subtle cards, pill badges, input fills.
+Dark Surfaces
+--bg-dark-canvas
+#0B0C0E
+High-contrast dark chapters (Products showcase, Footer, Engineering DNA).
+
+
+--bg-dark-card
+#14161A
+Cards and UI frames on dark sections.
+
+
+--bg-dark-border
+#262930
+1px hairlines and dividers on dark sections.
+Typography
+--text-primary
+#0B0C0E
+Headings and primary body copy on light mode.
+
+
+--text-secondary
+#52555C
+Supporting paragraphs, captions, navigation links.
+
+
+--text-muted
+#8A8E96
+Metadata, timestamps, subtle labels, placeholders.
+
+
+--text-on-dark
+#F8F8F6
+Primary text on dark sections (softened off-white to prevent eye strain).
+
+
+--text-on-dark-muted
+#9CA0A8
+Secondary copy on dark sections.
+Borders & Hairlines
+--border-light
+#E6E6E2
+1px section dividers, card outlines, table borders.
+
+
+--border-strong
+#C9C9C3
+Active input borders, focus outlines.
+Semantic / UI States
+--status-success
+#15803D
+Live system badges, form confirmation, ROI positive metrics.
+
+
+--status-warning
+#B45309
+Caution callouts, beta tags.
+
+
+--status-error
+#DC2626
+Form validation errors.
+
+3.3 Product & Vertical Color Coding
+Because Helion builds multiple in-house products and operates across distinct verticals (similar to Bending Spoons' multi-product portfolio and Altura Labz's product catalog), each vertical gets a disciplined, muted-editorial sub-accent. These appear only as small category pills, product card icon tints, or thin 2px top borders—keeping the main page cohesive.
+
+Business Vertical / Product Line
+Accent Name
+Primary HEX
+Soft Tint BG (Light Mode)
+Dark Mode Accent
+Where to Use
+In-House AI Products & Tools
+Solar Ember
+#E04F16
+#FDF2ED
+#F97316
+Product cards, AI tool badges, interactive demos.
+Custom Enterprise & ERP
+Slate Cobalt
+#1D4ED8
+#EFF4FF
+#60A5FA
+ERP architecture visuals, enterprise case studies, workflow diagrams.
+AI Consulting & Training
+Forest Sage
+#166534
+#ECFDF3
+#4ADE80
+Business transformation playbooks, department ROI tags (Sales, Ops, Accounting).
+Web3 & Core Infrastructure
+Deep Indigo
+#4338CA
+#EEF2FF
+#818CF8
+Legacy Web3 tooling showcase, security/protocol engineering notes.
+
+
+Product UI Color Rule: Individual in-house apps built by Helion may have their own distinct app icon color, but when presented on helion.agency/products, they should sit inside uniform #F6F6F3 (light) or #14161A (dark) framing containers so the portfolio looks curated like an art gallery.
+4. Typography System
+Bending Spoons relies on clean, geometric-neo-grotesque typography with tight letter-spacing on large headings and generous readability on body text.
+Font Stack
+Primary Display & UI Font: Plus Jakarta Sans or Inter (Free via Google Fonts; closest accessible alternatives to Neue Haas Grotesk / Söhne). Recommendation: Inter (with cv02, cv03, cv04, cv11 OpenType features enabled) or Geist Sans for crisp modern tech clarity.
+Technical / Eyebrow Accent Font: JetBrains Mono or Geist Mono — used strictly for uppercase micro-labels (e.g., 01 / ENTERPRISE ERP, CASE STUDY, AI WORKFLOWS) at 11px–12px.
+Type Scale (Desktop / Mobile)
+Role
+Font Family
+Weight
+Size (Desktop / Mobile)
+Line Height
+Letter Spacing
+Hero H1
+ Inter / Geist Sans
+ 600 (SemiBold)
+72px / 40px
+1.04
+-0.035em
+Section H2
+ Inter / Geist Sans
+ 600 (SemiBold)
+48px / 32px
+1.10
+-0.03em
+Card / Feature H3
+ Inter / Geist Sans
+ 500 (Medium)
+24px / 20px
+1.25
+-0.02em
+Lead Paragraph
+ Inter / Geist Sans
+ 400 (Regular)
+20px / 18px
+1.55
+-0.01em
+Body Copy
+ Inter / Geist Sans
+ 400 (Regular)
+16px / 15px
+1.65
+0em
+Eyebrow / Tag
+ JetBrains Mono
+ 500 (Medium)
+12px / 11px
+1.20
++0.08em (ALL CAPS)
+Button / Nav
+ Inter / Geist Sans
+ 500 (Medium)
+14px / 14px
+1.00
+-0.01em
+
+5. Logo & Mark Direction
+Wordmark: Clean, custom-kerned lowercase or title-case sans-serif (helion or Helion) in SemiBold weight (#0B0C0E on light, #FFFFFF on dark). Avoid heavy stylized "cyber/crypto" fonts.
+Logomark Concept: A minimalist geometric solar/orbital symbol—for example, a sharp negative-space "H" formed by two architectural pillars bridged by a subtle solar arc or precision dot in Solar Ember (#E04F16).
+Clear Space: Minimum padding equal to the height of the letter "o" in the wordmark on all four sides.
+Lockups: Horizontal lockup ([Mark] Helion) for website header; standalone [Mark] for favicons, app footers, and social avatars.
+6. Imagery, Photography & Visual Assets Guide
+Visuals make or break the Bending Spoons aesthetic. Ban all generic AI clichés (glowing blue brains, robot hands touching human hands, floating purple neon networks, cheesy stock photos of people pointing at laptops).
+Photography Art Direction
+Lighting: Natural, directional daylight or warm architectural interior lighting. High dynamic range with deep, clean shadows.
+Color Grading: Slightly desaturated, editorial filmic tones (neutral grays, warm skin tones, subtle architectural warmth) so photos blend effortlessly with #FFFFFF, #F6F6F3, and #0B0C0E.
+Composition: Uncluttered backgrounds, strong geometric lines, authentic candid moments rather than posed smiles.
+Section-by-Section Image & Visual Asset Plan
+Landing Page Section
+Visual Type
+Exact Concept & Subject Matter
+Format / Aspect Ratio
+1. Hero Section
+Full-bleed or Wide Editorial Visual
+High-contrast architectural photo of a calm, sunlit modern engineering workspace or clean minimalist concrete/glass geometry—OR a crisp, dark-framed interactive bento preview of Helion's software suite.
+16:9 or 21:9 wide banner; subtle 12px rounded corners (border-radius: 12px) or full-bleed.
+2. Core Pillars (3 Cards)
+Custom Editorial Minimalist Graphics / Clean UI Crops
+1. In-House Products: Clean cropped UI screenshot of flagship AI tool on #F6F6F3 canvas.2. Custom ERP: Crisp, uncluttered modular dashboard/table view showing real-time operations.3. AI Consulting: Candid monochrome or warm-graded photo of a workshop/strategy session with a traditional business team.
+4:3 aspect ratio cards with 1px #E6E6E2 border.
+3. Products Portfolio (Dark Section)
+High-Contrast Product Showcase Mockups
+Clean flat browser/device frames (no angled 3D perspective skews) displaying Helion's in-house apps and AI tools. Pair each product with a sharp square app icon (64x64px) and a crisp UI highlight crop.
+16:10 showcase cards on #14161A surface.
+4. Traditional Business AI Transformation
+Clean Workflow Diagram + Editorial Photo
+A minimalist, monochrome node-based diagram (clean 1px lines, Solar Ember active pulse) illustrating how AI plugs into Operations, Sales, Marketing, and Accounting—paired with a grounded real-world photo of a manufacturing, logistics, or corporate office environment.
+Split 50/50 layout (diagram on left, editorial photo on right).
+5. Engineering DNA / Web3 Heritage
+Architectural / Technical Visual
+Minimalist black-and-white macro architectural photo or a clean, restrained monospace code/system-architecture schematic showing reliability, security, and uptime.
+16:9 wide strip or 3-column metric grid.
+6. Team & Culture Section
+Authentic Team Portraits
+Bending Spoons signature move: candid, warm, naturally lit portraits of founders and engineers collaborating at whiteboards or desks. Consistent lighting and neutral wardrobe tones.
+3:4 vertical editorial portraits in an asymmetric masonry or 3-column grid.
+
+Iconography & Diagrams
+Icon Library: Lucide Icons or Phosphor Icons (Regular / 1.5px stroke weight). Never use filled/3D glossy icons.
+Diagrams: Use thin 1px #C9C9C3 lines, clean #FFFFFF nodes, JetBrains Mono labels, and #E04F16 only for the active data path or key outcome node.
+7. Landing Page Architecture (helion.agency)
+A Bending Spoons–inspired flow designed to convert both enterprise/traditional business clients and product users/partners:
+
+Minimal Sticky Header (Light Mode):
+Left: Helion wordmark.
+Center/Right: Products, Enterprise, AI Consulting, About (clean 14px links, no dropdown clutter).
+Far Right: Solid #0B0C0E pill or sharp-rounded button (Work with us / Book a Call).
+Monumental Hero (Light Mode — #FFFFFF):
+Eyebrow tag in mono: SOFTWARE STUDIO & AI CONSULTING
+Oversized H1: "We engineer software that endures—and AI that actually works."
+Concise 2-line subcopy explaining the 3 pillars (In-house AI products, Custom ERPs, AI consulting & training).
+Dual CTA: Primary black button (Start a Conversation) + Secondary ghost/underline link (Explore Our Products →).
+Full-width editorial visual / product reel below the fold line.
+The Three Pillars Section (Warm Alabaster — #F6F6F3):
+Clean 3-column editorial grid with vertical-specific accent dots:
+01 / In-House Products: Proprietary applications & AI tools built and scaled internally.
+02 / Enterprise Software & ERPs: Custom operational backbones tailored to complex business logic.
+03 / AI Consulting & Training: Hands-on AI adoption across Sales, Operations, Marketing, and Accounting.
+Featured Products Showcase (Obsidian Dark Chapter — #0B0C0E):
+Modeled after Bending Spoons' app showcase & Altura Labz's /products page.
+Large editorial cards for each in-house product / AI tool / Web3 tool: Product Name, 1-line value prop, vertical tag, clean flat UI preview, and Visit Product → link.
+AI for Traditional Businesses (Light Mode — #FFFFFF):
+Interactive 4-tab or 2x2 grid showing concrete deliverables for traditional enterprises:
+Operations: Automated reporting, inventory & ERP intelligence.
+Sales: AI lead enrichment, proposal drafting, CRM automation.
+Marketing: Content pipelines, campaign analytics, audience workflows.
+Accounting: Automated invoice reconciliation, expense categorization, financial summaries.
+Includes a dedicated callout for Executive & Team AI Training Workshops.
+Our Engineering Heritage (Subtle Light — #F6F6F3):
+Brief, high-trust narrative bridging Helion's origin in Web3 tooling (where security, precision, and zero-downtime architecture are mandatory) to today's enterprise ERP and AI systems.
+3–4 crisp stat blocks (e.g., Products Shipped, Enterprise Workflows Automated, Core Engineering Stack).
+High-Contrast CTA & Architectural Footer (Obsidian Dark — #0B0C0E):
+Bold H2: "Ready to build or modernize?"
+Single clean CTA button in Solar Ember (#E04F16) or Pure White (#FFFFFF) leading to a streamlined inquiry form / Cal.com booking link.
+Minimal 4-column footer with helion.agency links, contact email, social links, and oversized muted wordmark at the bottom.
+8. Implementation Cheat Sheet (CSS Variables)
+s
+:root {
+/* Brand Core */
+--helion-obsidian: #0B0C0E;
+--helion-white: #FFFFFF;
+--helion-alabaster: #F6F6F3;
+--helion-ember: #E04F16;
+--helion-ember-hover: #B83D0D;
+
+/* Text */
+--text-primary: #0B0C0E;
+--text-secondary: #52555C;
+--text-muted: #8A8E96;
+--text-on-dark: #F8F8F6;
+--text-on-dark-muted: #9CA0A8;
+
+/* Borders */
+--border-light: #E6E6E2;
+--border-dark: #262930;
+
+/* Vertical Accents */
+--vertical-ai: #E04F16;
+--vertical-erp: #1D4ED8;
+--vertical-consulting: #166534;
+--vertical-web3: #4338CA;
+
+/* Typography */
+--font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-mono: 'JetBrains Mono', monospace;
+
+/* Radii & Spacing */
+--radius-sm: 6px;
+--radius-md: 12px;
+--radius-pill: 9999px;
+--section-py: 128px;
+}
