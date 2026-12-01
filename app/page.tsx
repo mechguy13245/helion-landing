@@ -1,5 +1,6 @@
 import HelionTemplate from "../components/helion-template";
 import { contactEmail } from "./site";
+import { policyLinks } from "./business";
 
 export default function Home() {
   return (
@@ -228,6 +229,10 @@ export default function Home() {
               { label: "Our process", href: "#process" },
               { label: "Questions", href: "#faq" },
             ],
+          },
+          {
+            title: "Policies & support",
+            links: policyLinks,
           },
           {
             title: "Capabilities",

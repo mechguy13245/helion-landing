@@ -119,3 +119,12 @@ img {
 .ovs-root .ovs-svc-row[data-open] .ovs-svc-prev {
   display: none;
 }
+.ovs-root .helion-business-address {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-style: normal;
+  color: var(--ovs-ink2);
+  font-size: 13px;
+  line-height: 1.6;
+}

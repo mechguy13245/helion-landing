@@ -26,6 +26,7 @@
 // pinned or re-parented. Everything is drawn in this file (canopy, logos,
 // product mocks, the tree) and nothing loads at runtime. Requires `gsap`.
 import * as React from "react";
+import { business } from "../app/business";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -4371,8 +4372,15 @@ export default function OverstoryStudioLanding({
                   </div>
                 ))}
                 <div>
-                  <p>Say hello</p>
+                  <p>{business.name}</p>
                   <ul>
+                    <li>
+                      <address className="helion-business-address">
+                        {business.address.map((line) => (
+                          <span key={line}>{line}</span>
+                        ))}
+                      </address>
+                    </li>
                     <li>
                       <a href={"mailto:" + email}>{email}</a>
                     </li>

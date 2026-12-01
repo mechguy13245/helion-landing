@@ -23,6 +23,14 @@ The original H-and-solar-dot logo and both original generated photographs have b
 
 Product screens are labeled illustrative concepts. The sample data inside them demonstrates possible interfaces. Contact buttons open an email draft to `hello@helion.agency`. Set `NEXT_PUBLIC_CONTACT_EMAIL` to change the recipient.
 
+## Policies and business information
+
+The footer links to Terms & Conditions, Privacy Policy, Cancellation & Refunds, Service Delivery, and Contact. These pages live under `app/(legal)/`. Shared business details and policy links are in `app/business.ts`.
+
+The business identity and registered address were supplied by the owner. The terms use Wyoming law, and project-specific fees, acceptance, cancellation, and refund arrangements follow written engagement agreements and applicable law. No fixed refund-processing period or blanket nonrefundable fee has been assumed. Privacy disclosures describe the current marketing website and email inquiry flow. Update them before adding tracking, checkout, account features, or new data practices.
+
+The public Flex pages reviewed did not establish a website-approval checklist for this application. Check any application-specific requirements supplied by Flex against these policies.
+
 ## Vercel
 
 Import this repository with the Next.js framework preset, its default build and output settings, and the repository root. Add `helion.agency` in the Vercel project’s domain settings.
