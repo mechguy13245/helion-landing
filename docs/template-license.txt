@@ -23,3 +23,7 @@ THE SOFTWARE.
 Source supplied by the user in design-studio-agency-landing-page-v1.zip.
 Component: Overstory Studio Landing
 Author: Kedhareswer Naidu — https://kedhar.pages.dev
+
+The supplied template identifies the canopy photograph as Adobe Stock #303147850
+(free collection), licensed through the template owner’s Adobe account, cropped,
+graded, and encoded as AVIF. It is included unchanged from the user-supplied template.

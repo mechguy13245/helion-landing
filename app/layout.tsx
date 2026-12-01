@@ -16,7 +16,10 @@ export const metadata: Metadata = {
     siteName: "Helion",
     type: "website",
     images: [
-      { url: "/studio.jpg", alt: "Sunlight across a concrete studio atrium" },
+      {
+        url: "/template-canopy.avif",
+        alt: "Trees framing a sunlit patch of sky",
+      },
     ],
   },
   twitter: { card: "summary_large_image" },

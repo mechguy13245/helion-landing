@@ -8,6 +8,7 @@ export default function Home() {
       theme="light"
       themeToggle={false}
       photo="/studio.jpg"
+      heroPhoto="/template-canopy.avif"
       links={[
         { label: "Studio", href: "#about" },
         { label: "What we do", href: "#services" },

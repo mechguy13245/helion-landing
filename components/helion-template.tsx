@@ -174,6 +174,8 @@ export interface OverstoryStudioLandingProps {
    * generated canopy instead.
    */
   photo?: string | null;
+  /** Optional photograph for the hero only. */
+  heroPhoto?: string;
   /** Seed for the generated canopy. Change it for a different tree ring. */
   seed?: number;
   /** "auto" follows the host's `.dark` class. Dark is the same forest at dusk. */
@@ -1275,18 +1277,36 @@ type PhotoProps = {
   scheme: "light" | "dark";
   onReady?: () => void;
   onFail?: () => void;
+  rotatePortrait?: boolean;
 };
 
 /**
  * Renders the supplied photograph with a soft-focus rim for the template's
- * scroll transition. Helion's architecture stays upright at every breakpoint.
+ * scroll transition. Canopy imagery can rotate to fit a portrait viewport.
  */
-function PhotoCanopy({ src, season, scheme, onReady, onFail }: PhotoProps) {
+function PhotoCanopy({
+  src,
+  season,
+  scheme,
+  onReady,
+  onFail,
+  rotatePortrait = false,
+}: PhotoProps) {
   const box = React.useRef(null as HTMLDivElement | null);
   const base = React.useRef(null as HTMLCanvasElement | null);
   const fore = React.useRef(null as HTMLCanvasElement | null);
   const cbs = React.useRef({ onReady, onFail });
   cbs.current = { onReady, onFail };
+  const [portrait, setPortrait] = React.useState(false);
+  React.useEffect(() => {
+    const element = box.current;
+    if (!element || !rotatePortrait) return;
+    const observer = new ResizeObserver(() =>
+      setPortrait(element.clientHeight > element.clientWidth * 1.05),
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [rotatePortrait]);
   React.useEffect(() => {
     let alive = true;
     const img = document.createElement("img");
@@ -1297,13 +1317,17 @@ function PhotoCanopy({ src, season, scheme, onReady, onFail }: PhotoProps) {
       if (!cv || !fv) return;
       const iw = img.naturalWidth;
       const ih = img.naturalHeight;
-      const W = iw;
-      const H = ih;
+      const W = rotatePortrait && portrait ? ih : iw;
+      const H = rotatePortrait && portrait ? iw : ih;
       cv.width = W;
       cv.height = H;
       const ctx = cv.getContext("2d", { willReadFrequently: true });
       if (!ctx) throw new Error("no 2d");
       ctx.save();
+      if (rotatePortrait && portrait) {
+        ctx.translate(W, 0);
+        ctx.rotate(Math.PI / 2);
+      }
       ctx.drawImage(img, 0, 0);
       ctx.restore();
       const dark = scheme === "dark";
@@ -1369,7 +1393,7 @@ function PhotoCanopy({ src, season, scheme, onReady, onFail }: PhotoProps) {
       img.onload = null;
       img.onerror = null;
     };
-  }, [src, season, scheme]);
+  }, [src, season, scheme, rotatePortrait, portrait]);
 
   return (
     <div
@@ -2383,6 +2407,7 @@ export default function OverstoryStudioLanding({
   currency = "$",
   season = "summer",
   photo = "/studio.jpg",
+  heroPhoto,
   seed = 7,
   theme = "auto",
   themeToggle = true,
@@ -3182,16 +3207,14 @@ export default function OverstoryStudioLanding({
               { attr: { cy: 70 }, duration: 4, ease: "none" },
               0,
             );
-            proc
-              .querySelectorAll(".ovs-step")
-              .forEach((st) =>
-                ScrollTrigger.create({
-                  trigger: st,
-                  start: "top 62%",
-                  end: "bottom 62%",
-                  toggleClass: { targets: st, className: "ovs-on" },
-                }),
-              );
+            proc.querySelectorAll(".ovs-step").forEach((st) =>
+              ScrollTrigger.create({
+                trigger: st,
+                start: "top 62%",
+                end: "bottom 62%",
+                toggleClass: { targets: st, className: "ovs-on" },
+              }),
+            );
           }
 
           /* 8. finale: you drop back down into the trees */
@@ -3478,7 +3501,8 @@ export default function OverstoryStudioLanding({
           >
             {usePhoto ? (
               <PhotoCanopy
-                src={photo as string}
+                src={heroPhoto || (photo as string)}
+                rotatePortrait={Boolean(heroPhoto)}
                 season={season}
                 scheme={scheme}
                 onReady={onHeroReady}
