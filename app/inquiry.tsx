@@ -1,6 +1,5 @@
 "use client";
 
-import { ArrowUpRight } from "lucide-react";
 import type { FormEvent } from "react";
 import { contactEmail } from "./site";
 
@@ -26,14 +25,30 @@ export function Inquiry() {
 
   return (
     <details className="inquiry">
-      <summary className="button button-light">Start an inquiry <ArrowUpRight size={17} aria-hidden="true" /></summary>
+      <summary className="button gradient-button">Start a project</summary>
       <form onSubmit={openEmail} aria-describedby="inquiry-help">
         <label htmlFor="inquiry-name">Your name</label>
-        <input id="inquiry-name" name="name" autoComplete="name" required maxLength={100} pattern={String.raw`.*\S.*`} />
+        <input
+          id="inquiry-name"
+          name="name"
+          autoComplete="name"
+          required
+          maxLength={100}
+          pattern={String.raw`.*\S.*`}
+        />
         <label htmlFor="inquiry-project">What are you working on?</label>
-        <textarea id="inquiry-project" name="project" required rows={4} maxLength={1500} onInput={(event) => event.currentTarget.setCustomValidity("")} />
+        <textarea
+          id="inquiry-project"
+          name="project"
+          required
+          rows={4}
+          maxLength={1500}
+          onInput={(event) => event.currentTarget.setCustomValidity("")}
+        />
         <p id="inquiry-help">This opens a draft in your email app.</p>
-        <button className="button button-light" type="submit">Open email draft</button>
+        <button className="button gradient-button" type="submit">
+          Open email draft
+        </button>
       </form>
     </details>
   );

@@ -1,30 +1,39 @@
 # Helion
 
-Next.js App Router website for Helion, a software development studio and AI consulting agency. The site is designed for deployment on Vercel and uses Node.js 22.
+Next.js App Router landing page for Helion, built around the Glassy / Solana Edition brand guide in `docs/brand-identity-and-landing-page-guide.txt`.
 
-## Local development
+The page includes a floating glass navigation, a custom iridescent glass hero, locally hosted Syne ExtraBold typography, product concept filters, an enterprise dashboard preview, keyboard-accessible AI workflow tabs, and an email inquiry form. Motion respects the visitor’s reduced-motion preference.
+
+## Development
+
+Requires Node.js 22.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000). Run `npm run build` for a production build and `npm run typecheck` for a standalone TypeScript check.
+Open [localhost:3000](http://localhost:3000).
 
-## Vercel deployment
+```sh
+npm run build
+npm run typecheck
+```
 
-Import this repository as a Next.js project. Use its repository root and the default Next.js build and output settings. Set `NEXT_PUBLIC_CONTACT_EMAIL` in Vercel if the studio will use an address other than `hello@helion.agency`. After deployment, add `helion.agency` to the project and follow [Vercel’s domain setup instructions](https://vercel.com/docs/domains/working-with-domains/add-a-domain).
+## Vercel
 
-The inquiry form opens a draft in the visitor’s email app. Verify that the configured recipient accepts mail before launch. Update the clearly labeled product concepts in `app/product-previews.tsx` when verified product names, screenshots, and destinations are available.
+Import this repository with the Next.js framework preset and its default build and output settings. Use the repository root.
 
-## Photography
+Set `NEXT_PUBLIC_CONTACT_EMAIL` to change the default recipient, `hello@helion.agency`. The inquiry form prepares a draft in the visitor’s email app. Confirm the recipient before launch. Add `helion.agency` in the Vercel project’s domain settings.
 
-Both images were generated with the built-in imagegen tool and are stored in `public/`.
+## Content
 
-**studio.jpg**
+Briefing, Space, and Protocol workspace are illustrative product concepts. The dashboard also uses illustrative data. Replace the concepts with verified names, screenshots, and product URLs when available. Performance figures and team portraits can be added when verified material is supplied.
 
-> Photorealistic natural architectural photography for the editorial hero of Helion, an engineering studio. Ultra-wide 2:1 composition. A monumental warm ivory board-formed concrete modernist research studio atrium, photographed low and diagonally across a broad quiet floor, an enormous elliptical ceiling aperture at upper right pouring a concentrated shaft of hard afternoon sunlight across the concrete floor, repetitive giant concrete structural piers on the right, shadowy interior at left and olive trees framed by a low open portico, one very small distant human figure for scale. Rich warm near-black shadows, tactile stone grain, cream highlights, understated museum architecture editorial with a tiny hint of rust tone, photographic film dynamic range, crisp rectilinear structural edges, restrained neutral palette. Fill the entire frame with the architecture, no outside margin, no typography or logos, no futuristic elements. Overall an inviting but monumental cinematic cover image, environment fills frame.
+## Assets
 
-**operations.jpg**
+The original glass sculpture is stored at `public/solar-glass.jpg`. It was created with the built-in imagegen tool using this prompt.
 
-> Photorealistic natural documentary editorial photograph, landscape 3:2, of two industrial operations colleagues seen candidly in three-quarter profile reviewing a work order at a desk in a working modern manufacturing facility, with one warehouse worker softly out of focus in background. Natural side light from tall factory windows, neutral unbranded workwear, desaturated warm gray and subtle olive, textured concrete and brushed steel, immersive composition, nuanced shadows, authentic body language, no posed smiles, no legible text or logos or watermark. Intended as editorial imagery for the AI implementation and training section of an engineering studio website.
+> Use case: stylized-concept. Asset type: premium engineering studio landing page hero artwork. A single sculptural twisted glass solar torus floating in a deep almost black #050507 void. Landscape 3:2 composition. Macro close view, large thick asymmetrical loop with elegant liquid curved facets and an elliptical opening, diagonal angle, occupying center and right of frame. Material is heavy optically clear smoked crystal with caustic streaks and chromatic dispersion, lit with fiery solar orange along the upper left and bottom front lip, vivid magenta and violet across the right edge, luminous icy mint on a small lower right rim. Inner opening very dark, with translucent layered refractions. Sophisticated tactile high contrast 3D CGI, studio product shot with dramatically focused specular light, deep shadows. No text, no logos, no background objects, no UI, no particles. Soft faint violet and warm orange haze close behind the object only, outer edges of frame remain pure near black. Beautiful art direction reminiscent of experimental glass sculpture photography, physically realistic optical distortion, polished luxury material, restrained glow. Full image asset suitable for a web hero.
+
+Syne is bundled under the SIL Open Font License in `public/fonts/OFL-Syne.txt`.

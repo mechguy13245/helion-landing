@@ -1,129 +1,327 @@
 import Image from "next/image";
-import { ArrowRight, ArrowUpRight, Boxes, ChevronDown, GraduationCap, Layers3, Workflow } from "lucide-react";
+import {
+  Boxes,
+  Check,
+  Code2,
+  Layers3,
+  ShieldCheck,
+  Sparkles,
+  Workflow,
+  Zap,
+} from "lucide-react";
 import { Header, Wordmark } from "./header";
 import { Inquiry } from "./inquiry";
-import { ProductPreviews } from "./product-previews";
+import { EnterprisePreview, ProductPreviews } from "./product-previews";
 import { contactEmail, contactLink, navigation } from "./site";
 import { Workflows } from "./workflows";
-
-const pillars = [
-  { title: "In-house products", description: "We build and run our own software and AI tools, so the advice we give comes from shipping and maintaining real products.", icon: Layers3, href: "#products", theme: "products" },
-  { title: "Enterprise software", description: "Custom ERPs and internal systems built around how your business handles orders, inventory, reporting, and approvals.", icon: Boxes, href: "#enterprise", theme: "enterprise" },
-  { title: "AI consulting & training", description: "We find the work AI can improve, integrate it with the systems you use, and train the people who will run it.", icon: Workflow, href: "#consulting", theme: "consulting" },
-];
 
 export default function Home() {
   return (
     <>
-      <a className="skip-link" href="#main">Skip to content</a>
+      <a href="#main" className="skip-link">
+        Skip to content
+      </a>
       <Header />
       <main id="main">
         <section className="hero container" aria-labelledby="hero-title">
-          <div className="hero-grid">
-            <div>
-              <p className="eyebrow with-dot">SOFTWARE STUDIO &amp; AI CONSULTING</p>
-              <h1 id="hero-title">Software built<br />to endure.<br />AI built to work<span>.</span></h1>
+          <div className="hero-ambient" aria-hidden="true" />
+          <div className="hero-copy">
+            <p className="hero-badge mono">
+              <Sparkles size={13} /> SOFTWARE STUDIO &amp; AI AGENCY
+            </p>
+            <h1 id="hero-title">
+              Products with
+              <br />
+              <span className="gradient-text">soul.</span> Systems
+              <br />
+              with scale.
+            </h1>
+            <p className="hero-description">
+              We build apps people love—and AI that runs your business. In-house
+              products, custom ERPs, and hands-on AI consulting. All under one
+              roof.
+            </p>
+            <div className="hero-actions">
+              <a href="#contact" className="button gradient-button">
+                Let’s build something
+              </a>
+              <a href="#products" className="button glass-button">
+                Explore products
+              </a>
             </div>
-            <div className="hero-aside">
-              <p>Helion builds its own AI products, engineers custom enterprise systems, and helps established businesses put AI to work.</p>
-              <div className="hero-actions">
-                <a href="#contact" className="button button-dark">Start a conversation <ArrowUpRight size={16} /></a>
-                <a href="#products" className="text-link">Explore our products <ArrowRight size={16} /></a>
+            <div className="hero-note">
+              <span className="mini-orbit" aria-hidden="true" />
+              <span>From first idea to shipped product.</span>
+            </div>
+          </div>
+          <div className="hero-art">
+            <Image
+              src="/solar-glass.jpg"
+              alt="A sculptural glass solar ring refracting orange, violet, and mint light"
+              fill
+              priority
+              sizes="(max-width: 760px) 100vw, 65vw"
+            />
+            <div className="floating-widget widget-ai glass">
+              <span className="widget-icon">
+                <Sparkles size={18} />
+              </span>
+              <div>
+                <span>AI WORKFLOW</span>
+                <strong>Ideas into action.</strong>
+              </div>
+              <span className="widget-check">
+                <Check size={13} />
+              </span>
+            </div>
+            <div className="floating-widget widget-build glass">
+              <span className="widget-icon cyan">
+                <Code2 size={18} />
+              </span>
+              <div>
+                <span>THE HELION WAY</span>
+                <strong>Built. Tested. Shipped.</strong>
               </div>
             </div>
           </div>
-          <div className="hero-image">
-            <Image src="/studio.jpg" alt="Sunlight cuts across the concrete floor of a modernist atrium" fill priority sizes="(max-width: 760px) 92vw, (max-width: 1480px) 92vw, 1320px" />
+        </section>
+
+        <section
+          className="capabilities container"
+          aria-labelledby="capabilities-title"
+        >
+          <div className="section-kicker">
+            <span className="eyebrow">ONE STUDIO. MANY POSSIBILITIES.</span>
+            <h2 id="capabilities-title" className="sr-only">
+              What we do
+            </h2>
+            <span className="mono muted">IDEA → ENGINEERING → IMPACT</span>
           </div>
-          <div className="hero-caption">
-            <span className="eyebrow">CLARITY ENGINEERED.</span>
-            <a href="#capabilities" className="eyebrow">EXPLORE THE STUDIO <ChevronDown size={15} /></a>
+          <div className="capability-grid">
+            <a className="capability glass orange" href="#products">
+              <span className="icon-squircle">
+                <Layers3 size={23} />
+              </span>
+              <h3>Apps worth opening.</h3>
+              <p>
+                Consumer products and AI tools we dream up, build, and run
+                ourselves.
+              </p>
+              <span className="card-link">
+                In-house products <span>↗</span>
+              </span>
+            </a>
+            <a className="capability glass cyan" href="#enterprise">
+              <span className="icon-squircle">
+                <Boxes size={23} />
+              </span>
+              <h3>Your business. Connected.</h3>
+              <p>
+                Custom ERPs and internal platforms made for the way your teams
+                work.
+              </p>
+              <span className="card-link">
+                Enterprise software <span>↗</span>
+              </span>
+            </a>
+            <a className="capability glass mint" href="#consulting">
+              <span className="icon-squircle">
+                <Workflow size={23} />
+              </span>
+              <h3>AI, put to work.</h3>
+              <p>
+                Practical automations and training that bring your whole team
+                along.
+              </p>
+              <span className="card-link">
+                AI consulting &amp; training <span>↗</span>
+              </span>
+            </a>
           </div>
         </section>
 
-        <section className="section subtle" id="capabilities" aria-labelledby="capabilities-title">
-          <div className="container">
-            <p className="eyebrow with-dot">WHAT WE DO</p>
-            <h2 id="capabilities-title">Products, platforms,<br />and practical AI.</h2>
-            <div className="pillar-grid">
-              {pillars.map(({ title, description, icon: Icon, href, theme }) => (
-                <a className={`pillar pillar-${theme}`} href={href} key={theme}>
-                  <span className="pillar-top"><span className="pillar-icon"><Icon size={23} strokeWidth={1.55} /></span><ArrowUpRight size={20} strokeWidth={1.6} /></span>
-                  <h3>{title}</h3>
-                  <p>{description}</p>
-                </a>
-              ))}
+        <section
+          className="section container"
+          id="products"
+          aria-labelledby="products-title"
+        >
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow orange">BUILT BY HELION</p>
+              <h2 id="products-title">
+                Small details.
+                <br />
+                <span className="muted-heading">Big product energy.</span>
+              </h2>
+            </div>
+            <p>
+              Useful by design. A joy to use.
+              <br />
+              Explore a few directions from our studio.
+              <br />
+              <span className="concept-note">
+                Illustrative product concepts.
+              </span>
+            </p>
+          </div>
+          <ProductPreviews />
+        </section>
+
+        <section
+          className="enterprise-section section"
+          id="enterprise"
+          aria-labelledby="enterprise-title"
+        >
+          <div className="container enterprise-grid">
+            <div className="enterprise-copy">
+              <p className="eyebrow cyan">ENTERPRISE, REIMAGINED</p>
+              <h2 id="enterprise-title">
+                Serious systems.
+                <br />
+                <span className="muted-heading">Zero friction.</span>
+              </h2>
+              <p>
+                Your business has its own logic. Your software should too. We
+                connect the tools, data, and teams behind your operations.
+              </p>
+              <ul className="feature-list">
+                <li>
+                  <Check size={16} /> Custom ERPs &amp; internal platforms
+                </li>
+                <li>
+                  <Check size={16} /> Integrations that connect your existing
+                  tools
+                </li>
+                <li>
+                  <Check size={16} /> Permissions, reporting &amp; room to grow
+                </li>
+              </ul>
+              <a className="button glass-button" href="#contact">
+                Build your platform
+              </a>
+            </div>
+            <EnterprisePreview />
+          </div>
+        </section>
+
+        <section
+          className="section container consulting-section"
+          id="consulting"
+          aria-labelledby="consulting-title"
+        >
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow mint">REAL BUSINESS. PRACTICAL AI.</p>
+              <h2 id="consulting-title">
+                Less busywork.
+                <br />
+                <span className="mint-text">More possibility.</span>
+              </h2>
+            </div>
+            <p>
+              Bring AI into the work you do every day.
+              <br />
+              Start with one process. Build from there.
+            </p>
+          </div>
+          <Workflows />
+        </section>
+
+        <section
+          className="section container about-section"
+          id="about"
+          aria-labelledby="about-title"
+        >
+          <div className="about-card glass">
+            <div>
+              <p className="eyebrow violet">OUR ROOTS RUN DEEP</p>
+              <h2 id="about-title">
+                Web3 roots.
+                <br />A builder’s mindset.
+              </h2>
+              <p>
+                We started in Web3 tooling, where permissions, precision, and
+                reliability matter from day one. Now that same engineering
+                discipline powers the products and platforms we build.
+              </p>
+              <a href="#contact" className="text-link">
+                Meet your next engineering partner
+              </a>
+            </div>
+            <div className="engineering-principles">
+              <div>
+                <ShieldCheck size={24} />
+                <h3>Careful by default.</h3>
+                <p>Security and clear data boundaries from the start.</p>
+              </div>
+              <div>
+                <Zap size={24} />
+                <h3>Made for real work.</h3>
+                <p>Build, test, and refine around everyday use.</p>
+              </div>
+              <div>
+                <Code2 size={24} />
+                <h3>Craft, all the way down.</h3>
+                <p>Thoughtful interfaces backed by maintainable code.</p>
+              </div>
             </div>
           </div>
         </section>
 
-        <section className="section dark" id="products" aria-labelledby="products-title">
-          <div className="container">
-            <p className="eyebrow with-dot">FROM THE STUDIO</p>
-            <div className="section-intro">
-              <h2 id="products-title">A look at what<br />we build.</h2>
-              <p>These interface concepts show how we approach AI tools and operational software. Both start with a specific job a team needs to get done.</p>
-            </div>
-            <ProductPreviews />
-            <div className="enterprise-detail" id="enterprise">
-              <div><p className="eyebrow with-dot">CUSTOM ENTERPRISE &amp; ERP</p><h3>Systems that fit your business.</h3></div>
-              <div><p>We design around your business rules, permissions, and integrations. Replace disconnected spreadsheets or extend the systems your teams already rely on.</p><a className="text-link" href="#contact">Discuss an enterprise project <ArrowUpRight size={16} /></a></div>
-            </div>
-          </div>
-        </section>
-
-        <section className="section" id="consulting" aria-labelledby="consulting-title">
-          <div className="container">
-            <p className="eyebrow with-dot">AI CONSULTING &amp; TRAINING</p>
-            <div className="section-intro">
-              <h2 id="consulting-title">AI for the work<br />you already do.</h2>
-              <p>Start with a workflow your team knows well. We map the process, integrate the right tools, and measure what changes in day-to-day work.</p>
-            </div>
-            <div className="consulting-grid">
-              <Workflows />
-              <div className="consulting-image"><Image src="/operations.jpg" alt="Operations colleagues reviewing a work order in a manufacturing facility" fill sizes="(max-width: 880px) 92vw, 45vw" /></div>
-            </div>
-            <div className="training">
-              <span className="training-icon"><GraduationCap size={29} strokeWidth={1.5} /></span>
-              <div><h3>Executive &amp; team workshops</h3><p>Hands-on training using your own workflows, with guidance on tool choice, review, and safe adoption.</p></div>
-              <a href="#contact" className="text-link">Talk about training <ArrowUpRight size={16} /></a>
-            </div>
-          </div>
-        </section>
-
-        <section className="section subtle about" id="about" aria-labelledby="about-title">
-          <div className="container">
-            <p className="eyebrow with-dot">OUR ENGINEERING HERITAGE</p>
-            <div className="section-intro">
-              <h2 id="about-title">Built on systems<br />engineering.</h2>
-              <p>Helion started in Web3 tooling, where careful work on security and reliability was part of the job. We bring that discipline to enterprise platforms and AI workflows today.</p>
-            </div>
-            <div className="principles">
-              <div><h3>Reliability</h3><p>Design for the edge cases teams encounter in production.</p></div>
-              <div><h3>Security</h3><p>Define permissions and data boundaries early.</p></div>
-              <div><h3>Maintainability</h3><p>Make systems teams can understand, operate, and extend.</p></div>
-            </div>
-          </div>
-        </section>
-
-        <section className="dark contact" id="contact" aria-labelledby="contact-title">
-          <div className="container contact-inner">
-            <div><p className="eyebrow with-dot">WORK WITH HELION</p><h2 id="contact-title">Ready to build<br />or modernize<span>?</span></h2></div>
-            <div><p>Tell us what you’re building or where your current systems are slowing you down.</p><Inquiry /></div>
+        <section
+          className="container contact-section"
+          id="contact"
+          aria-labelledby="contact-title"
+        >
+          <div className="contact-card glass">
+            <span className="contact-orbit" aria-hidden="true" />
+            <p className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+            <h2 id="contact-title">
+              Let’s build
+              <br />
+              something <span className="gradient-text">iconic.</span>
+            </h2>
+            <p>
+              A new product. A better system. Your first step with AI.
+              <br />
+              Tell us what’s on your mind.
+            </p>
+            <Inquiry />
           </div>
         </section>
       </main>
-
-      <footer className="dark footer">
-        <div className="container">
-          <div className="footer-grid">
-            <div><a href="#top" aria-label="Helion home"><Wordmark /></a><p>Software studio &amp; AI consulting</p></div>
-            <div><h2 className="eyebrow">CAPABILITIES</h2>{navigation.slice(0, 3).map(({ label, href }) => <a href={href} key={href}>{label}</a>)}</div>
-            <div><h2 className="eyebrow">STUDIO</h2><a href="#about">About Helion</a><a href="#contact">Work with us</a></div>
-            <div><h2 className="eyebrow">CONTACT</h2><a href={contactLink}>{contactEmail}</a></div>
+      <footer className="container footer">
+        <div className="footer-top">
+          <div>
+            <a href="#top" aria-label="Helion home">
+              <Wordmark />
+            </a>
+            <p>
+              Software that hits different.
+              <br />
+              AI that actually ships.
+            </p>
           </div>
-          <div className="footer-wordmark" aria-hidden="true">Helion<span>.</span></div>
-          <div className="footer-bottom"><span>© Helion</span><a href="#top">Back to top <ArrowUpRight size={14} /></a></div>
+          <div>
+            <span className="eyebrow">EXPLORE</span>
+            {navigation.map(({ label, href }) => (
+              <a href={href} key={href}>
+                {label}
+              </a>
+            ))}
+          </div>
+          <div>
+            <span className="eyebrow">START A CONVERSATION</span>
+            <a href={contactLink}>{contactEmail}</a>
+            <span className="footer-note">Good things start with a hello.</span>
+          </div>
+        </div>
+        <div className="footer-watermark" aria-hidden="true">
+          helion<span>✦</span>
+        </div>
+        <div className="footer-bottom">
+          <span>© {new Date().getFullYear()} Helion. Built with intent.</span>
+          <a href="#top">Back to top ↑</a>
         </div>
       </footer>
     </>
