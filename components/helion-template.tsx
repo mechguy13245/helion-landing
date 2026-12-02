@@ -53,14 +53,11 @@ export type OvsStat = {
   label: string;
 };
 
-export type OvsServiceArt = "brand" | "product" | "site" | "code" | "system";
-
 export type OvsService = {
   title: string;
   text: string;
   tags: string[];
   time: string;
-  art?: OvsServiceArt;
 };
 
 export type OvsMock = "dashboard" | "chat" | "doc" | "mobile";
@@ -240,35 +237,35 @@ const DEFAULT_STATS = [
 const DEFAULT_SERVICES = [
   {
     title: "Brand & Identity",
-    art: "brand",
+
     time: "2 to 3 weeks",
     text: "Names, marks and a visual voice that make a seed-stage company look like it already won.",
     tags: ["Naming", "Logo & mark", "Type & colour", "Guidelines"],
   },
   {
     title: "Product Design",
-    art: "product",
+
     time: "3 to 6 weeks",
     text: "Flows, prototypes and interfaces your users understand on the first click, tested before a line of code.",
     tags: ["Research", "Wireframes", "High-fidelity UI", "Prototypes"],
   },
   {
     title: "Marketing Sites",
-    art: "site",
+
     time: "2 to 4 weeks",
     text: "Fast, animated, CMS-backed sites that turn launch traffic into booked demos.",
     tags: ["Next.js", "Copywriting", "CMS", "SEO & analytics"],
   },
   {
     title: "Engineering",
-    art: "code",
+
     time: "Ongoing",
     text: "Production React, Next.js and React Native, shipped by the same people who designed it.",
     tags: ["Frontend", "APIs", "Auth & billing", "CI/CD"],
   },
   {
     title: "Design Systems",
-    art: "system",
+
     time: "3 to 5 weeks",
     text: "Tokens, components and docs, so your own team keeps shipping UI that looks like you after we leave.",
     tags: ["Figma library", "Coded components", "Storybook", "Docs"],
@@ -1737,370 +1734,6 @@ function Magnet({
   );
 }
 
-/* ------------------------------------------------------- service previews */
-
-function ServiceArt({ art }: { art?: OvsServiceArt }) {
-  switch (art) {
-    case "brand":
-      return (
-        <svg className="ovs-svg" viewBox="0 0 240 160" aria-hidden="true">
-          <rect width="240" height="160" rx="14" fill="var(--ovs-card)" />
-          <rect
-            x="18"
-            y="18"
-            width="96"
-            height="124"
-            rx="10"
-            fill="var(--ovs-accent)"
-          />
-          <g
-            transform="translate(66 80) scale(2.2) translate(-16 -16)"
-            fill="var(--ovs-soft)"
-          >
-            {Array.from({ length: 8 }, (_, i) => (
-              <path
-                key={i}
-                transform={"rotate(" + i * 45 + " 16 16)"}
-                d="M16 1.6c2.6 1.9 3.6 4.4 2.6 7.2-.6 1.6-1.6 2.4-2.6 2.8-1-.4-2-1.2-2.6-2.8-1-2.8 0-5.3 2.6-7.2z"
-                opacity={i % 2 ? 0.6 : 1}
-              />
-            ))}
-          </g>
-          {[
-            "var(--ovs-soft)",
-            "var(--ovs-ink)",
-            "var(--ovs-mist)",
-            "var(--ovs-accent)",
-          ].map((c, i) => (
-            <rect
-              key={i}
-              x={128 + (i % 2) * 50}
-              y={18 + Math.floor(i / 2) * 50}
-              width="42"
-              height="42"
-              rx="8"
-              fill={c}
-              stroke="var(--ovs-line)"
-            />
-          ))}
-          <text
-            x="128"
-            y="138"
-            fontSize="26"
-            fontFamily="Georgia, serif"
-            fill="var(--ovs-ink)"
-          >
-            Aa
-          </text>
-          <text
-            x="170"
-            y="138"
-            fontSize="26"
-            fontWeight="700"
-            fill="var(--ovs-ink)"
-          >
-            Aa
-          </text>
-        </svg>
-      );
-    case "product":
-      return (
-        <svg className="ovs-svg" viewBox="0 0 240 160" aria-hidden="true">
-          <rect width="240" height="160" rx="14" fill="var(--ovs-card)" />
-          <rect
-            x="16"
-            y="16"
-            width="62"
-            height="128"
-            rx="8"
-            fill="var(--ovs-mist)"
-          />
-          {[0, 1, 2, 3, 4].map((i) => (
-            <rect
-              key={i}
-              x="26"
-              y={30 + i * 20}
-              width={i === 1 ? 42 : 34}
-              height="8"
-              rx="4"
-              fill={i === 1 ? "var(--ovs-accent)" : "var(--ovs-line)"}
-            />
-          ))}
-          <rect
-            x="90"
-            y="16"
-            width="134"
-            height="40"
-            rx="8"
-            fill="var(--ovs-mist)"
-          />
-          <rect
-            x="100"
-            y="28"
-            width="60"
-            height="8"
-            rx="4"
-            fill="var(--ovs-ink)"
-          />
-          <rect
-            x="100"
-            y="40"
-            width="90"
-            height="6"
-            rx="3"
-            fill="var(--ovs-line)"
-          />
-          <rect
-            x="90"
-            y="66"
-            width="64"
-            height="78"
-            rx="8"
-            fill="var(--ovs-soft)"
-          />
-          <rect
-            x="160"
-            y="66"
-            width="64"
-            height="78"
-            rx="8"
-            fill="var(--ovs-mist)"
-          />
-          <path
-            d="M98 128c10-18 20-6 30-22s18-6 20-14"
-            fill="none"
-            stroke="var(--ovs-accent)"
-            strokeWidth="3"
-            strokeLinecap="round"
-          />
-          <circle
-            cx="192"
-            cy="104"
-            r="20"
-            fill="none"
-            stroke="var(--ovs-accent)"
-            strokeWidth="6"
-            strokeDasharray="80 200"
-            strokeLinecap="round"
-          />
-        </svg>
-      );
-    case "site":
-      return (
-        <svg className="ovs-svg" viewBox="0 0 240 160" aria-hidden="true">
-          <rect width="240" height="160" rx="14" fill="var(--ovs-card)" />
-          <rect
-            x="12"
-            y="12"
-            width="216"
-            height="136"
-            rx="10"
-            fill="var(--ovs-mist)"
-          />
-          {[0, 1, 2].map((i) => (
-            <circle
-              key={i}
-              cx={24 + i * 10}
-              cy="23"
-              r="3"
-              fill="var(--ovs-line)"
-            />
-          ))}
-          <rect x="12" y="32" width="216" height="1" fill="var(--ovs-line)" />
-          <rect
-            x="62"
-            y="54"
-            width="116"
-            height="12"
-            rx="6"
-            fill="var(--ovs-ink)"
-          />
-          <rect
-            x="82"
-            y="72"
-            width="76"
-            height="12"
-            rx="6"
-            fill="var(--ovs-accent)"
-          />
-          <rect
-            x="94"
-            y="94"
-            width="52"
-            height="16"
-            rx="8"
-            fill="var(--ovs-ink)"
-          />
-          {[0, 1, 2, 3].map((i) => (
-            <rect
-              key={i}
-              x={36 + i * 46}
-              y="122"
-              width="32"
-              height="8"
-              rx="4"
-              fill="var(--ovs-line)"
-            />
-          ))}
-        </svg>
-      );
-    case "code":
-      return (
-        <svg className="ovs-svg" viewBox="0 0 240 160" aria-hidden="true">
-          <rect width="240" height="160" rx="14" fill="#0f1a12" />
-          {[
-            [18, 40, "#c4dc52"],
-            [64, 60, "#8fb7d9"],
-            [18, 30, "#e6b765"],
-            [52, 90, "#c4dc52"],
-            [52, 50, "#d9e3cf"],
-            [18, 70, "#8fb7d9"],
-            [36, 44, "#e6b765"],
-            [18, 20, "#d9e3cf"],
-          ].map((r, i) => (
-            <rect
-              key={i}
-              x={(r[0] as number) + 14}
-              y={22 + i * 15}
-              width={r[1] as number}
-              height="7"
-              rx="3.5"
-              fill={r[2] as string}
-              opacity="0.85"
-            />
-          ))}
-          <rect x="160" y="110" width="64" height="30" rx="8" fill="#1c2c1f" />
-          <circle cx="174" cy="125" r="4" fill="#9be15d" />
-          <rect
-            x="184"
-            y="121"
-            width="30"
-            height="8"
-            rx="4"
-            fill="#d9e3cf"
-            opacity="0.6"
-          />
-        </svg>
-      );
-    default:
-      return (
-        <svg className="ovs-svg" viewBox="0 0 240 160" aria-hidden="true">
-          <rect width="240" height="160" rx="14" fill="var(--ovs-card)" />
-          <rect
-            x="16"
-            y="16"
-            width="60"
-            height="22"
-            rx="11"
-            fill="var(--ovs-ink)"
-          />
-          <rect
-            x="84"
-            y="16"
-            width="60"
-            height="22"
-            rx="11"
-            fill="none"
-            stroke="var(--ovs-ink)"
-            strokeWidth="1.5"
-          />
-          <rect
-            x="152"
-            y="16"
-            width="72"
-            height="22"
-            rx="11"
-            fill="var(--ovs-accent)"
-          />
-          <rect
-            x="16"
-            y="48"
-            width="44"
-            height="24"
-            rx="12"
-            fill="var(--ovs-mist)"
-          />
-          <circle cx="48" cy="60" r="9" fill="var(--ovs-accent)" />
-          <rect
-            x="70"
-            y="52"
-            width="16"
-            height="16"
-            rx="4"
-            fill="var(--ovs-accent)"
-          />
-          <path d="M73 60l3 3 6-6" stroke="#fff" strokeWidth="2" fill="none" />
-          <rect
-            x="96"
-            y="54"
-            width="128"
-            height="12"
-            rx="6"
-            fill="var(--ovs-mist)"
-          />
-          <rect
-            x="96"
-            y="54"
-            width="70"
-            height="12"
-            rx="6"
-            fill="var(--ovs-soft)"
-          />
-          <rect
-            x="16"
-            y="84"
-            width="100"
-            height="60"
-            rx="10"
-            fill="var(--ovs-mist)"
-          />
-          <rect
-            x="124"
-            y="84"
-            width="100"
-            height="60"
-            rx="10"
-            fill="var(--ovs-mist)"
-          />
-          <rect
-            x="28"
-            y="98"
-            width="50"
-            height="8"
-            rx="4"
-            fill="var(--ovs-ink)"
-          />
-          <rect
-            x="28"
-            y="112"
-            width="76"
-            height="6"
-            rx="3"
-            fill="var(--ovs-line)"
-          />
-          <rect
-            x="136"
-            y="98"
-            width="40"
-            height="8"
-            rx="4"
-            fill="var(--ovs-ink)"
-          />
-          <rect
-            x="136"
-            y="112"
-            width="70"
-            height="6"
-            rx="3"
-            fill="var(--ovs-line)"
-          />
-        </svg>
-      );
-  }
-}
-
-/* -------------------------------------------------------------- case mocks */
-
 function CaseMock({ mock, name }: { mock?: OvsMock; name: string }) {
   if (mock === "mobile")
     return (
@@ -2496,7 +2129,6 @@ export default function OverstoryStudioLanding({
   const usePhoto = !!photo && !photoFail;
   const [active, setActive] = React.useState("");
   const [svcOpen, setSvcOpen] = React.useState(-1);
-  const [svcHover, setSvcHover] = React.useState(0);
   const [quarterly, setQuarterly] = React.useState(false);
   const [faqOpen, setFaqOpen] = React.useState(0);
   const [quote, setQuote] = React.useState(0);
@@ -3031,7 +2663,7 @@ export default function OverstoryStudioLanding({
             ),
           );
 
-          /* 5. services: rows draw their rules, the preview follows the cursor */
+          /* 5. services: rows draw their rules */
           gsap.fromTo(
             q(".ovs-svc-row"),
             { "--ovs-rule": 0 },
@@ -3047,55 +2679,6 @@ export default function OverstoryStudioLanding({
               },
             },
           );
-          const list = q(".ovs-svc-list")[0] as HTMLElement | undefined;
-          const prev = q(".ovs-svc-prev")[0] as HTMLElement | undefined;
-          if (fine && list && prev) {
-            const px = gsap.quickTo(prev, "x", {
-              duration: 0.6,
-              ease: "power3.out",
-            });
-            const py = gsap.quickTo(prev, "y", {
-              duration: 0.6,
-              ease: "power3.out",
-            });
-            const pr = gsap.quickTo(prev, "rotate", {
-              duration: 0.8,
-              ease: "power3.out",
-            });
-            let lx = 0;
-            const mv = (e: PointerEvent) => {
-              const b = list.getBoundingClientRect();
-              const x = e.clientX - b.left;
-              px(x + 28);
-              py(e.clientY - b.top - 90);
-              pr(clamp((x - lx) * 0.6, -10, 10));
-              lx = x;
-            };
-            const en = () =>
-              gsap.to(prev, {
-                autoAlpha: 1,
-                scale: 1,
-                duration: 0.5,
-                ease: "expo.out",
-              });
-            const lv = () =>
-              gsap.to(prev, {
-                autoAlpha: 0,
-                scale: 0.6,
-                duration: 0.4,
-                ease: "power3.in",
-              });
-            gsap.set(prev, { autoAlpha: 0, scale: 0.6 });
-            list.addEventListener("pointermove", mv);
-            list.addEventListener("pointerenter", en);
-            list.addEventListener("pointerleave", lv);
-            undo.push(() => {
-              list.removeEventListener("pointermove", mv);
-              list.removeEventListener("pointerenter", en);
-              list.removeEventListener("pointerleave", lv);
-            });
-          }
-
           /* 6. work: a horizontal track on wide screens, cards that lean with the speed */
           const workEl = q("[data-work]")[0] as HTMLElement | undefined;
           const track = q("[data-track]")[0] as HTMLElement | undefined;
@@ -3707,21 +3290,7 @@ export default function OverstoryStudioLanding({
                   {svc.text}
                 </p>
               </div>
-              <div
-                className="ovs-svc-list"
-                onPointerLeave={() => setSvcHover(svcOpen >= 0 ? svcOpen : 0)}
-              >
-                <div className="ovs-svc-prev" aria-hidden="true">
-                  {svcItems.map((s, i) => (
-                    <div
-                      key={i}
-                      className="ovs-svc-art"
-                      data-on={i === svcHover ? "" : undefined}
-                    >
-                      <ServiceArt art={s.art} />
-                    </div>
-                  ))}
-                </div>
+              <div className="ovs-svc-list">
                 {svcItems.map((s, i) => {
                   const open = svcOpen === i;
                   return (
@@ -3729,7 +3298,6 @@ export default function OverstoryStudioLanding({
                       key={s.title}
                       className="ovs-svc-row"
                       data-open={open ? "" : undefined}
-                      onPointerEnter={() => setSvcHover(i)}
                     >
                       <h3 className="ovs-svc-h">
                         <button
@@ -3737,7 +3305,6 @@ export default function OverstoryStudioLanding({
                           aria-expanded={open}
                           aria-controls={uid + "svc" + i}
                           onClick={() => setSvcOpen(open ? -1 : i)}
-                          onFocus={() => setSvcHover(i)}
                         >
                           <span className="ovs-svc-n">0{i + 1}</span>
                           <span className="ovs-svc-t">{s.title}</span>
@@ -4596,10 +4163,6 @@ const OVS_CSS = `
 
 /* services */
 .ovs-svc-list{position:relative}
-.ovs-svc-prev{position:absolute;left:0;top:0;z-index:4;width:240px;height:160px;pointer-events:none;border-radius:16px;box-shadow:0 30px 60px -20px rgba(10,20,8,.4);overflow:hidden;visibility:hidden;opacity:0}
-.ovs-svc-art{position:absolute;inset:0;clip-path:inset(100% 0 0 0);transition:clip-path .6s cubic-bezier(.7,0,.2,1)}
-.ovs-svc-art[data-on]{clip-path:inset(0 0 0 0)}
-.ovs-svc-art .ovs-svg{width:240px;height:160px}
 .ovs-svc-row{--ovs-rule:1;position:relative;border-top:1px solid transparent}
 .ovs-svc-row::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:var(--ovs-line);transform:scaleX(var(--ovs-rule));transform-origin:0 50%}
 .ovs-svc-row:last-child{border-bottom:1px solid var(--ovs-line)}
@@ -4821,7 +4384,7 @@ const OVS_CSS = `
 
 /* responsive */
 @media (max-width:1020px){.ovs-links{display:none}.ovs-burger{display:flex}.ovs-nav-in{justify-content:space-between}.ovs-plans{grid-template-columns:1fr;max-width:520px}.ovs-stats{grid-template-columns:repeat(2,1fr);row-gap:40px}.ovs-foot-top{grid-template-columns:1fr}.ovs-svc-time{display:none}.ovs-svc-h button{grid-template-columns:44px 1fr 40px}.ovs-svc-body{grid-template-columns:44px 1fr}}
-@media (max-width:820px){.ovs-proc-grid{grid-template-columns:1fr}.ovs-tree-col{display:none}.ovs-step{opacity:1;min-height:0}.ovs-faq-grid{grid-template-columns:1fr}.ovs-foot-cols{grid-template-columns:repeat(2,1fr);row-gap:36px}.ovs-card-meta{grid-template-columns:1fr}.ovs-card-metric{text-align:left;align-items:flex-start}.ovs-svc-prev{display:none}}
+@media (max-width:820px){.ovs-proc-grid{grid-template-columns:1fr}.ovs-tree-col{display:none}.ovs-step{opacity:1;min-height:0}.ovs-faq-grid{grid-template-columns:1fr}.ovs-foot-cols{grid-template-columns:repeat(2,1fr);row-gap:36px}.ovs-card-meta{grid-template-columns:1fr}.ovs-card-metric{text-align:left;align-items:flex-start}}
 @media (max-width:560px){.ovs-root[data-photo] .ovs-copy::before{left:-4%;right:-4%;top:-14%;bottom:-14%}.ovs-nav-cta{display:none}.ovs-logo-row{column-gap:20px}.ovs-h1{font-size:clamp(36px,10.4vw,56px)}.ovs-quote figcaption{flex-wrap:wrap}.ovs-mock-phone{width:190px}.ovs-mk-kpis b{font-size:14px}.ovs-acc-item p{padding-right:0}}
-@media (prefers-reduced-motion:reduce){.ovs-sway,.ovs-sway-p,.ovs-status i,.ovs-clock i,.ovs-dapple i,.ovs-plan-ring,.ovs-cue-line::after,.ovs-sheet a{animation:none}.ovs-dots i{animation:none;transform:scaleX(1)}.ovs-fold,.ovs-svc-art,.ovs-svc-row::after,.ovs-svc-t,.ovs-seg-pill,.ovs-nav,.ovs-mock,.ovs-card-sun{transition:none}}
+@media (prefers-reduced-motion:reduce){.ovs-sway,.ovs-sway-p,.ovs-status i,.ovs-clock i,.ovs-dapple i,.ovs-plan-ring,.ovs-cue-line::after,.ovs-sheet a{animation:none}.ovs-dots i{animation:none;transform:scaleX(1)}.ovs-fold,.ovs-svc-row::after,.ovs-svc-t,.ovs-seg-pill,.ovs-nav,.ovs-mock,.ovs-card-sun{transition:none}}
 `;

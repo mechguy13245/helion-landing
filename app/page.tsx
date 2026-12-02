@@ -99,7 +99,7 @@ export default function Home() {
         items: [
           {
             title: "In-house products",
-            art: "product",
+
             time: "Build & run",
             text: "Applications we design, build, and maintain ourselves. We bring that experience to product development for our clients.",
             tags: [
@@ -111,7 +111,7 @@ export default function Home() {
           },
           {
             title: "Enterprise software",
-            art: "system",
+
             time: "Built around you",
             text: "Custom ERPs and internal tools that bring orders, inventory, reporting, and approvals into one place.",
             tags: [
@@ -123,7 +123,7 @@ export default function Home() {
           },
           {
             title: "Integrations & automation",
-            art: "code",
+
             time: "Connected systems",
             text: "Connect existing software and automate repeatable tasks, from moving data between systems to generating reports.",
             tags: [
@@ -135,7 +135,7 @@ export default function Home() {
           },
           {
             title: "Team training",
-            art: "brand",
+
             time: "Hands-on workshops",
             text: "Practical training on the software and processes your team uses, with documentation they can refer to after the session.",
             tags: [
@@ -147,7 +147,7 @@ export default function Home() {
           },
           {
             title: "Systems engineering",
-            art: "site",
+
             time: "Web3 roots",
             text: "Helion began in Web3 tooling. We apply that experience in permissions, security, and reliability to the systems we build today.",
             tags: [
