@@ -21,7 +21,7 @@ Edit Helion’s page content in `app/page.tsx`. The adapted template component l
 
 The original H-and-solar-dot logo and both original generated photographs have been restored from the first build. The template’s original canopy image is used in the hero, including its portrait orientation behavior. The architectural image is used in the contact section. The operations image supports the AI training section. The canopy image is extracted unchanged from the supplied template into `public/template-canopy.avif`.
 
-Product screens are labeled illustrative concepts. The sample data inside them demonstrates possible interfaces. Contact buttons open an email draft to `hello@helion.agency`. Set `NEXT_PUBLIC_CONTACT_EMAIL` to change the recipient.
+Product screens are labeled illustrative concepts. The sample data inside them demonstrates possible interfaces. Contact buttons open an email draft to `team@helion.agency`. Set `NEXT_PUBLIC_CONTACT_EMAIL` to change the recipient.
 
 ## Policies and business information
 

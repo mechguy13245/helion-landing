@@ -1,2 +1,2 @@
 export const contactEmail =
-  process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@helion.agency";
+  process.env.NEXT_PUBLIC_CONTACT_EMAIL || "team@helion.agency";
