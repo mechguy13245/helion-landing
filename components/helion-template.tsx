@@ -74,6 +74,8 @@ export type OvsCase = {
   /** Two colours for the card's backdrop. */
   tint?: [string, string];
   href?: string;
+  /** Screenshot of the product's own site, shown in a browser frame instead of a mock. */
+  shot?: string;
 };
 
 export type OvsStep = {
@@ -3430,7 +3432,27 @@ export default function OverstoryStudioLanding({
                     >
                       <div className="ovs-card-art">
                         <span className="ovs-card-sun" />
-                        <CaseMock mock={c.mock} name={c.client} />
+                        {c.shot ? (
+                          <div className="ovs-mock ovs-shot" data-mock>
+                            <div className="ovs-shot-bar" aria-hidden="true">
+                              <i />
+                              <i />
+                              <i />
+                              <span>{c.year}</span>
+                            </div>
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                              src={c.shot}
+                              alt={c.client + " website"}
+                              width={1120}
+                              height={630}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </div>
+                        ) : (
+                          <CaseMock mock={c.mock} name={c.client} />
+                        )}
                       </div>
                       <div className="ovs-card-meta">
                         <p className="ovs-card-client">
@@ -4230,6 +4252,11 @@ const OVS_CSS = `
 .ovs-card-next .ovs-btn-dark{background:#10150d;color:#f4f6f0}
 .ovs-mock{position:relative;width:min(100%,520px);border-radius:16px;background:var(--ovs-card);box-shadow:0 40px 80px -30px rgba(10,20,8,.45),0 0 0 1px rgba(0,0,0,.05);overflow:hidden;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
 .ovs-card:hover .ovs-mock{transform:translateY(-8px)}
+.ovs-shot{width:min(100%,560px);border-radius:12px;background:#fff}
+.ovs-shot-bar{display:flex;align-items:center;gap:6px;height:26px;padding:0 10px;background:#f4f4f1;border-bottom:1px solid rgba(0,0,0,.06)}
+.ovs-shot-bar i{width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.14)}
+.ovs-shot-bar span{margin-left:8px;font-size:10.5px;letter-spacing:.01em;color:rgba(0,0,0,.45)}
+.ovs-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top}
 .ovs-mk-bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-bottom:1px solid var(--ovs-line)}
 .ovs-mk-bar i{width:8px;height:8px;border-radius:50%;background:var(--ovs-line)}
 .ovs-mk-bar span{margin-left:10px;font-size:11px;color:var(--ovs-ink2)}
