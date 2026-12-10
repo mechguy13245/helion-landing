@@ -4,61 +4,37 @@ import HelionTemplate, {
 import { contactEmail } from "./site";
 import { policyLinks } from "./business";
 
-// Enable when real project examples are ready to publish.
-const showProjectExamples = false;
+const showProjectExamples = true;
 
 const projectExamples: NonNullable<OverstoryStudioLandingProps["work"]> = {
-  kicker: "Interface concepts",
-  title: "Examples of what we build.",
+  kicker: "Our products",
+  title: "Products we build and run.",
   next: "Have a project in mind?",
   items: [
     {
-      client: "Team workspace",
+      client: "SealByte",
       mark: "scribe",
-      kind: "Interface concept",
-      title: "Find team updates in one place.",
-      metric: "Web applications",
-      metricLabel: "Updates, notes, and decisions in a shared workspace.",
-      year: "Preview",
-      href: "/contact",
+      kind: "Smart contract audits",
+      title: "AI-assisted security audits, signed off by people.",
+      metric: "Web3 security",
+      metricLabel:
+        "Smart contract and AI system audits with a free 48-hour first scan.",
+      year: "sealbyte.org",
+      href: "https://sealbyte.org",
       mock: "doc",
-      tint: ["#dedfcf", "#a6b5a0"],
+      tint: ["#dbe8e2", "#7cc9b0"],
     },
     {
-      client: "Sales workflows",
+      client: "VidLash",
       mark: "slash",
-      kind: "Interface concept",
-      title: "Track proposals from draft to approval.",
-      metric: "Sales",
-      metricLabel: "Manage proposals, approvals, and customer records.",
-      year: "Preview",
-      href: "/contact",
-      mock: "chat",
-      tint: ["#e9e2cf", "#c9a865"],
-    },
-    {
-      client: "Operations platform",
-      mark: "knot",
-      kind: "Interface concept",
-      title: "Review orders and inventory.",
-      metric: "Enterprise",
-      metricLabel: "Orders, inventory, and exceptions in one operational view.",
-      year: "Preview",
-      href: "/contact",
-      mock: "dashboard",
-      tint: ["#d4e0ee", "#7d9cc4"],
-    },
-    {
-      client: "Focus app",
-      mark: "venn",
-      kind: "Interface concept",
-      title: "Plan a focused work session.",
-      metric: "Consumer",
-      metricLabel: "A timer and task list for planning focused work.",
-      year: "Preview",
-      href: "/contact",
+      kind: "AI video studio",
+      title: "Turn a story into a finished video.",
+      metric: "Consumer app",
+      metricLabel: "Script, voice, images, and render in one browser studio.",
+      year: "vidlash.si",
+      href: "https://www.vidlash.si",
       mock: "mobile",
-      tint: ["#e6d9e4", "#b48aa8"],
+      tint: ["#efdcdc", "#c9707a"],
     },
   ],
 };
@@ -74,7 +50,7 @@ export default function Home() {
       links={[
         { label: "Studio", href: "#about" },
         { label: "What we do", href: "#services" },
-        ...(showProjectExamples ? [{ label: "Examples", href: "#work" }] : []),
+        ...(showProjectExamples ? [{ label: "Products", href: "#work" }] : []),
         { label: "Our process", href: "#process" },
         { label: "Questions", href: "#faq" },
       ]}
@@ -246,7 +222,7 @@ export default function Home() {
             title: "Capabilities",
             links: [
               ...(showProjectExamples
-                ? [{ label: "Application examples", href: "#work" }]
+                ? [{ label: "Our products", href: "#work" }]
                 : []),
               { label: "Enterprise software", href: "#services" },
               { label: "Team training", href: "#training" },

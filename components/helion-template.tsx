@@ -3419,7 +3419,14 @@ export default function OverstoryStudioLanding({
                       href={c.href || "#contact"}
                       onClick={c.href ? undefined : go("#contact")}
                       className="ovs-card-link"
-                      aria-label={c.client + ": discuss a similar project"}
+                      {...(c.href?.startsWith("http")
+                        ? { target: "_blank", rel: "noopener" }
+                        : {})}
+                      aria-label={
+                        c.href?.startsWith("http")
+                          ? c.client + ": visit " + c.year
+                          : c.client + ": discuss a similar project"
+                      }
                     >
                       <div className="ovs-card-art">
                         <span className="ovs-card-sun" />
