@@ -74,7 +74,7 @@ export type OvsCase = {
   /** Two colours for the card's backdrop. */
   tint?: [string, string];
   href?: string;
-  /** Screenshot of the product's own site, shown in a browser frame instead of a mock. */
+  /** Product image shown in a browser frame instead of a mock. */
   shot?: string;
 };
 
@@ -3425,7 +3425,7 @@ export default function OverstoryStudioLanding({
                         ? { target: "_blank", rel: "noopener" }
                         : {})}
                       aria-label={
-                        c.href?.startsWith("http")
+                        c.href
                           ? c.client + ": visit " + c.year
                           : c.client + ": discuss a similar project"
                       }
@@ -3443,7 +3443,7 @@ export default function OverstoryStudioLanding({
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img
                               src={c.shot}
-                              alt={c.client + " website"}
+                              alt={c.client + " preview"}
                               width={1120}
                               height={630}
                               loading="lazy"

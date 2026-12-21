@@ -1,0 +1,35 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/vidlash",
+      "destination": "https://vidlash-landing.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/vidlash/app",
+      "destination": "https://vidlash.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/gateleaf",
+      "destination": "https://gateleaf-landing.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/gateleaf/app",
+      "destination": "https://gateleaf-app.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/siftwake",
+      "destination": "https://siftwake.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/siftwake/app",
+      "destination": "https://siftwake-app.vercel.app/",
+      "permanent": false
+    }
+  ]
+}

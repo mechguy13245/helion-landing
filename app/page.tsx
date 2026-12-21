@@ -34,10 +34,36 @@ const projectExamples: NonNullable<OverstoryStudioLandingProps["work"]> = {
       metricLabel:
         "Type a topic, pick a character, and get a voiced, captioned 60-second Short.",
       year: "vidlash.si",
-      href: "https://www.vidlash.si",
+      href: "/vidlash",
       mock: "mobile",
       shot: "/product-vidlash.jpg",
       tint: ["#f6dcd2", "#d0545c"],
+    },
+    {
+      client: "Gateleaf",
+      mark: "leaf",
+      kind: "Japan travel planning",
+      title: "Plan your trip and prepare your visa paperwork.",
+      metric: "Travel planning & documents",
+      metricLabel:
+        "Build an itinerary, check your booking dates, and prepare a draft Schedule of Stay.",
+      year: "gateleaf-landing.vercel.app",
+      href: "/gateleaf",
+      shot: "/product-gateleaf.webp",
+      tint: ["#e3ebd9", "#88a38b"],
+    },
+    {
+      client: "Siftwake",
+      mark: "watch",
+      kind: "Competitive research",
+      title: "Know what to build next.",
+      metric: "App review analysis",
+      metricLabel:
+        "Turn competitor app reviews into evidence-backed briefs for product decisions.",
+      year: "siftwake.vercel.app",
+      href: "/siftwake",
+      shot: "/product-siftwake.png",
+      tint: ["#eeebff", "#a79df6"],
     },
   ],
 };
