@@ -6,6 +6,60 @@ import { policyLinks } from "./business";
 
 const showProjectExamples = true;
 
+const productLinks = [
+  {
+    name: "SealByte",
+    url: "https://www.sealbyte.org/",
+    description:
+      "Senior auditors review smart contracts and AI systems, verify findings and sign the audit report.",
+    example: "How the audit works",
+    section: "process",
+  },
+  {
+    name: "VidLash",
+    url: "https://www.vidlash.si/",
+    description:
+      "Turn a question into a short AI explainer video with narration, illustrations and captions.",
+    example: "Watch example videos",
+    section: "examples",
+  },
+  {
+    name: "Gateleaf",
+    url: "https://gateleaf-landing.vercel.app/",
+    description:
+      "Plan a Japan trip, check booking dates and draft a visa itinerary (Schedule of Stay) for VFS New Delhi.",
+    example: "View a sample itinerary",
+    section: "itinerary",
+  },
+  {
+    name: "Siftwake",
+    url: "https://siftwake.vercel.app/",
+    description:
+      "Compare competitor app reviews with your own customer feedback to decide what to test next.",
+    example: "Explore a research brief",
+    section: "brief",
+  },
+];
+
+function ProductDirectory() {
+  return (
+    <nav className="helion-products" aria-labelledby="footer-products">
+      <h2 id="footer-products">Products by Helion</h2>
+      <ul>
+        {productLinks.map(({ name, url, description, example, section }) => (
+          <li key={name}>
+            <h3>
+              <a href={url}>{name} <span aria-hidden="true">↗</span></a>
+            </h3>
+            <p>{description}</p>
+            <a href={url + "#" + section}>{example}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
 const projectExamples: NonNullable<OverstoryStudioLandingProps["work"]> = {
   kicker: "Our products",
   title: "Products we build and run.",
@@ -234,6 +288,7 @@ export default function Home() {
         button: "Start a conversation",
       }}
       footer={{
+        products: showProjectExamples && <ProductDirectory />,
         columns: [
           {
             title: "Studio",

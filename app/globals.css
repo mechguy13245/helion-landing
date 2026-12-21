@@ -125,3 +125,64 @@ img {
   font-size: 13px;
   line-height: 1.6;
 }
+
+.helion-products {
+  padding-bottom: clamp(36px, 5vw, 64px);
+  margin-bottom: clamp(36px, 5vw, 64px);
+  border-bottom: 1px solid rgb(237 241 230 / 20%);
+}
+.helion-products h2 {
+  font-size: clamp(24px, 2.4vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  margin-bottom: 28px;
+}
+.helion-products ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+.helion-products li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.helion-products h3 {
+  font-size: 19px;
+  font-weight: 550;
+  letter-spacing: -0.02em;
+}
+.helion-products h3 span {
+  font-size: 15px;
+  margin-left: 3px;
+}
+.helion-products p {
+  flex: 1;
+  color: #c2cebc;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 40ch;
+}
+.helion-products li > a {
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #82947e;
+  padding: 4px 0;
+}
+.helion-products a:is(:hover, :focus-visible) {
+  color: #d2efaa;
+  text-decoration-color: currentColor;
+  outline-color: currentColor;
+}
+@media (max-width: 960px) {
+  .helion-products ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .helion-products ul {
+    grid-template-columns: 1fr;
+  }
+}

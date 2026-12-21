@@ -158,6 +158,7 @@ export interface OverstoryStudioLandingProps {
   } | null;
   cta?: { title?: string; text?: string; button?: string } | null;
   footer?: {
+    products?: React.ReactNode;
     columns?: { title: string; links: OvsLink[] }[];
     city?: string;
     timeZone?: string;
@@ -3940,6 +3941,7 @@ export default function OverstoryStudioLanding({
       {ft ? (
         <footer className="ovs-foot">
           <div className="ovs-wrap">
+            {footer?.products}
             <div className="ovs-foot-top">
               <div className="ovs-news helion-footer-message">
                 <p className="helion-footer-tagline">
