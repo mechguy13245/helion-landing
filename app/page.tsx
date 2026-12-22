@@ -14,6 +14,8 @@ const productLinks = [
       "Senior auditors review smart contracts and AI systems, verify findings and sign the audit report.",
     example: "How the audit works",
     section: "process",
+    guide: "guides/security-audit-scope-checklist",
+    guideLabel: "Prepare an audit scope brief",
   },
   {
     name: "VidLash",
@@ -22,6 +24,8 @@ const productLinks = [
       "Turn a question into a short AI explainer video with narration, illustrations and captions.",
     example: "Watch example videos",
     section: "examples",
+    guide: "guides/make-an-educational-short",
+    guideLabel: "Make an educational short",
   },
   {
     name: "Gateleaf",
@@ -30,6 +34,8 @@ const productLinks = [
       "Plan a Japan trip, check booking dates and draft a visa itinerary (Schedule of Stay) for VFS New Delhi.",
     example: "View a sample itinerary",
     section: "itinerary",
+    guide: "guides/japan-visa-itinerary-example",
+    guideLabel: "Read a Japan visa itinerary example",
   },
   {
     name: "Siftwake",
@@ -38,6 +44,8 @@ const productLinks = [
       "Compare competitor app reviews with your own customer feedback to decide what to test next.",
     example: "Explore a research brief",
     section: "brief",
+    guide: "guides/feature-request-prioritization",
+    guideLabel: "Prioritize feature requests",
   },
 ];
 
@@ -46,13 +54,14 @@ function ProductDirectory() {
     <nav className="helion-products" aria-labelledby="footer-products">
       <h2 id="footer-products">Products by Helion</h2>
       <ul>
-        {productLinks.map(({ name, url, description, example, section }) => (
+        {productLinks.map(({ name, url, description, example, section, guide, guideLabel }) => (
           <li key={name}>
             <h3>
               <a href={url}>{name} <span aria-hidden="true">↗</span></a>
             </h3>
             <p>{description}</p>
             <a href={url + "#" + section}>{example}</a>
+            <a href={url + guide}>{guideLabel}</a>
           </li>
         ))}
       </ul>

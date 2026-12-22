@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import "./globals.css";
+import { PUBLIC_ORIGIN } from "./public-site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://helion.agency"),
+  metadataBase: new URL(PUBLIC_ORIGIN),
   title: "Helion — Software Development Studio",
   description:
     "Helion Studio LLC builds applications, custom business systems, and software integrations.",
