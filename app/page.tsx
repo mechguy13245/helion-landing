@@ -29,7 +29,7 @@ const productLinks = [
   },
   {
     name: "Gateleaf",
-    url: "https://gateleaf-landing.vercel.app/",
+    url: "https://www.gateleaf.org/",
     description:
       "Plan a Japan trip, check booking dates and draft a visa itinerary (Schedule of Stay) for VFS New Delhi.",
     example: "View a sample itinerary",
@@ -39,7 +39,7 @@ const productLinks = [
   },
   {
     name: "Siftwake",
-    url: "https://siftwake.vercel.app/",
+    url: "https://www.siftwake.org/",
     description:
       "Compare competitor app reviews with your own customer feedback to decide what to test next.",
     example: "Explore a research brief",
@@ -110,7 +110,7 @@ const projectExamples: NonNullable<OverstoryStudioLandingProps["work"]> = {
       metric: "Travel planning & documents",
       metricLabel:
         "Build an itinerary, check your booking dates, and prepare a draft Schedule of Stay.",
-      year: "gateleaf-landing.vercel.app",
+      year: "www.gateleaf.org",
       href: "/gateleaf",
       shot: "/product-gateleaf.webp",
       tint: ["#e3ebd9", "#88a38b"],
@@ -123,7 +123,7 @@ const projectExamples: NonNullable<OverstoryStudioLandingProps["work"]> = {
       metric: "App review analysis",
       metricLabel:
         "Turn competitor app reviews into evidence-backed briefs for product decisions.",
-      year: "siftwake.vercel.app",
+      year: "www.siftwake.org",
       href: "/siftwake",
       shot: "/product-siftwake.png",
       tint: ["#eeebff", "#a79df6"],

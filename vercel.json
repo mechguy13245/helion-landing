@@ -13,22 +13,22 @@
     },
     {
       "source": "/gateleaf",
-      "destination": "https://gateleaf-landing.vercel.app/",
+      "destination": "https://www.gateleaf.org/",
       "permanent": false
     },
     {
       "source": "/gateleaf/app",
-      "destination": "https://gateleaf-app.vercel.app/",
+      "destination": "https://app.gateleaf.org/",
       "permanent": false
     },
     {
       "source": "/siftwake",
-      "destination": "https://siftwake.vercel.app/",
+      "destination": "https://www.siftwake.org/",
       "permanent": false
     },
     {
       "source": "/siftwake/app",
-      "destination": "https://siftwake-app.vercel.app/",
+      "destination": "https://app.siftwake.org/",
       "permanent": false
     }
   ]
