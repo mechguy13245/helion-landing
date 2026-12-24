@@ -34,16 +34,14 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body id="top">
-        {process.env.POSTHOG_PROJECT_TOKEN && (
-          <Script
-            id="helion-analytics"
-            src="/helion-analytics.js"
-            strategy="beforeInteractive"
-            data-product="helion"
-            data-surface="landing"
-            data-project-token={process.env.POSTHOG_PROJECT_TOKEN}
-          />
-        )}
+        <Script
+          id="helion-analytics"
+          src="/helion-analytics.js"
+          strategy="beforeInteractive"
+          data-product="helion"
+          data-surface="landing"
+          data-project-token={process.env.POSTHOG_PROJECT_TOKEN}
+        />
         {children}
       </body>
     </html>

@@ -1,6 +1,9 @@
 /* Helion's common PostHog browser events. This file is shared by all product sites. */
 (() => {
-  const { product, surface, projectToken } = document.currentScript?.dataset ?? {};
+  const { product, surface, projectToken: configuredToken } = document.currentScript?.dataset ?? {};
+  // The custom-domain deployment can also use the public, write-only project token.
+  const projectToken = configuredToken || (["helion.agency", "www.helion.agency"].includes(location.hostname)
+    ? "phc_ugctmM4BwVikpmTNSvrVpkWhEoTHkp8T4yTGx8gkZSfE" : "");
   if (!/^phc_[A-Za-z0-9_-]+$/.test(projectToken ?? "") || window.helionAnalytics) return;
 
   const root = ["vidlash.si", "gateleaf.org", "siftwake.org", "sealbyte.org", "helion.agency"]
