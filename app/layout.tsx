@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
@@ -32,7 +33,19 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
-      <body id="top">{children}</body>
+      <body id="top">
+        {process.env.POSTHOG_PROJECT_TOKEN && (
+          <Script
+            id="helion-analytics"
+            src="/helion-analytics.js"
+            strategy="beforeInteractive"
+            data-product="helion"
+            data-surface="landing"
+            data-project-token={process.env.POSTHOG_PROJECT_TOKEN}
+          />
+        )}
+        {children}
+      </body>
     </html>
   );
 }

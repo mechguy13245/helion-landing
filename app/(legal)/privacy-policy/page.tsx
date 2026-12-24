@@ -61,17 +61,13 @@ export default function PrivacyPage() {
       <section>
         <h2>Cookies and browser storage</h2>
         <p>
-          The current website application does not set analytics or advertising
-          cookies, use tracking pixels, or save visitor profiles in local
-          storage. Hosting or security infrastructure may use essential
-          technical storage or process network information to deliver and
-          protect the site.
+          We use PostHog to count site visits and product link clicks. A first-party cookie
+          stores a random browser ID. Hosting and security infrastructure can use essential
+          technical storage to deliver and protect the site.
         </p>
         <p>
-          You can manage cookies and website storage in your browser. If we
-          introduce optional analytics or marketing technologies, we will update
-          this notice and provide any consent choices required by applicable
-          law.
+          You can <a href="?analytics=off">disable analytics</a> in this browser.
+          We honor Do Not Track and Global Privacy Control.
         </p>
       </section>
       <section>
